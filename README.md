@@ -1,4 +1,4 @@
-# The Motor Ledger
+# UK Motoring Post
 
 A period-inspired independent automotive newspaper, built as a responsive editorial website.
 
