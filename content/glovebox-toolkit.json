@@ -1,0 +1,206 @@
+{
+  "slug": "glovebox-toolkit",
+  "section": "Workshop",
+  "kicker": "Workshop · Field notes",
+  "title": "In Defence of the Glovebox Toolkit",
+  "coverTitle": "In Defence of the Glovebox Toolkit",
+  "standfirst": "Cars have shed their toolkits, their spare wheels and increasingly their dipsticks. The faults that strand British drivers have not changed at all. A costed case for putting a few things back.",
+  "coverBlurb": "Battery and tyre faults still lead the call-out tables, yet only 3% of new cars carry a spare. What a useful boot actually holds, and what it costs.",
+  "briefTitle": "Why the modern boot needs a jump pack, a plug kit and a spanner that fits",
+  "byline": "Mae Foster",
+  "role": "Workshop editor",
+  "dateline": "Coventry",
+  "date": "2026-07-25",
+  "readingMinutes": 5,
+  "category": "workshop",
+  "heroCaption": "A jump pack, a plug kit and a torch: three items that cover the two commonest reasons a British car stops.",
+  "keyFacts": [
+    { "label": "Flat batteries", "value": "24% of RAC call-outs, first Monday of 2025" },
+    { "label": "New cars with a spare", "value": "3% of 313 models reviewed, 2023" },
+    { "label": "Space-saver speed limit", "value": "Usually 50 mph" },
+    { "label": "Pothole call-outs", "value": "26,048 attended by the RAC in 2025" },
+    { "label": "Local road repair backlog", "value": "£18.62bn, England and Wales, 2025–26" }
+  ],
+  "body": [
+    {
+      "type": "dropcapPara",
+      "text": "Battery issues have long been the number one cause of RAC breakdowns, and on the first Monday of 2025 they accounted for 24% of everything the patrols attended. That is one figure from one very busy day, published by the RAC on 31 December 2025, and it should be read as such. The shape of it holds all year, though. The thing most likely to end a British journey is not a catastrophic failure of anything expensive. It is a lead-acid box that has quietly stopped holding charge."
+    },
+    {
+      "type": "para",
+      "text": "Set that against what the modern car actually carries. The toolkit has gone. The spare wheel has very largely gone. On a growing number of cars the dipstick has gone too, replaced by a menu item and a warning light. What has not changed is the failure list, which remains stubbornly mechanical and mostly cheap to deal with at the kerbside, provided you have something to deal with it."
+    },
+    { "type": "subhead", "text": "The League Table Barely Moves" },
+    {
+      "type": "para",
+      "text": "Battery first, tyres and wheels close behind: that is the ranking both large recovery operators describe. The RAC said in December 2025 that battery issues have long topped its list, with patrols attending hundreds of thousands of them a year. The AA, publishing its electric-vehicle breakdown data in July 2024, put it more precisely: the top 30% of faults it attends are tyres, wheels and the 12-volt battery, and that is true whether or not the car burns anything."
+    },
+    {
+      "type": "statRow",
+      "items": [
+        { "value": "24%", "label": "of RAC breakdowns on the first Monday of 2025 were flat batteries", "source": "RAC, 2025" },
+        { "value": "3%", "label": "of 313 new car models reviewed came with any form of spare wheel", "source": "RAC, 2023" },
+        { "value": "26,048", "label": "pothole-related breakdowns attended by RAC patrols in 2025", "source": "RAC, 2026" }
+      ]
+    },
+    {
+      "type": "para",
+      "text": "That last clause deserves attention, because the working assumption is that an electric car fails differently. The AA's own figures say otherwise. Running out of charge accounted for 1.4% of its EV call-outs in June 2024 and 2.2% across the preceding twelve months, a small and shrinking share of the workload. The traction battery is not what strands people. The 12-volt battery is, and every electric car has one, running the lights, the wipers and the dashboard that lets the thing wake up at all."
+    },
+    {
+      "type": "quote",
+      "text": "There's no exception either when it comes to the type of car you drive. Electric vehicles face the same risk as internal combustion engines.",
+      "speaker": "Nick Mullender, mobile servicing and repairs team leader, RAC",
+      "sourceIndex": 0
+    },
+    { "type": "subhead", "text": "The Spare Wheel Left Without a Vote" },
+    {
+      "type": "para",
+      "text": "RAC research published on 20 November 2023 reviewed 313 new car models across 28 brands and found eight offering any form of spare wheel, half of those only on particular variants. That is roughly 3% of the range, and the consequence shows up in the call-out log: the RAC attended close to 200,000 jobs in 2022 where a driver had a puncture and nothing to put on the car, against around 165,000 four years earlier."
+    },
+    {
+      "type": "quote",
+      "text": "Getting a puncture on a journey has to be one of the most irritating breakdowns for drivers, especially if it's as a result of hitting one of the plethora of potholes that currently characterise so many of our roads.",
+      "speaker": "Rod Dennis, breakdown spokesman, RAC",
+      "sourceIndex": 1
+    },
+    {
+      "type": "para",
+      "text": "What arrives in place of the spare is one of two things. A space saver, which the AA's guidance restricts to 50 mph and sometimes to one axle only, and which exists to reach a tyre fitter rather than a holiday cottage. Or a canister of sealant with a small compressor. Auto Express tested seven tyre repair fluids in a group test published in November 2025, drilling a 4 mm hole to simulate a puncture; the manufacturers' own claims topped out between 5 mm and 6 mm. That is the honest boundary of the technology. Sealant fixes the puncture you did not have: small, round, in the tread, with the rim intact. It does nothing for a sidewall cut, a blowout, or a wheel folded by a kerb."
+    },
+    {
+      "type": "pullquote",
+      "text": "Sealant fixes the puncture you did not have: small, round, in the tread, with the rim intact."
+    },
+    { "type": "subhead", "text": "The Road Surface Is Not Helping" },
+    {
+      "type": "para",
+      "text": "The Asphalt Industry Alliance's ALARM survey, published on 17 March 2026 with responses from 79% of local highway authorities, puts the one-time cost of clearing the carriageway maintenance backlog in England and Wales at £18.62 billion, and the time to do it at twelve years. Local roads are now resurfaced once every 97 years on average, up from once every 93 years in the previous survey. Councils filled 1.9 million potholes in 2025–26 at a cost of £149.3 million, and one mile in every ten still needs attention inside the year."
+    },
+    {
+      "type": "para",
+      "text": "The RAC's count, published on 16 February 2026, is the figure that matters at the roadside: 26,048 breakdowns in 2025 for damaged shock absorbers, broken suspension springs and distorted wheels, up 15% on 22,703 the year before. Compensation is a poor substitute for a spare. The same ALARM survey records £15.9 million paid out to road users in England, London and Wales, and a further £15.1 million spent on the staff who process the claims, which is very nearly a pound of administration for every pound of redress."
+    },
+    {
+      "type": "table",
+      "title": "The state of the surface",
+      "source": "AIA ALARM survey report 2026",
+      "columns": ["Measure", "England and Wales, 2025–26"],
+      "rows": [
+        ["One-time cost to clear the carriageway backlog", "£18.62bn"],
+        ["Estimated time to clear it", "12 years"],
+        ["Average resurfacing frequency, all local road classes", "Once every 97 years"],
+        ["Potholes filled during the year", "1,903,498"],
+        ["Average cost of a reactive pothole repair", "£93.79"],
+        ["Paid to road users in compensation claims", "£15.9m"],
+        ["Staff cost of processing those claims", "£15.1m"]
+      ]
+    },
+    { "type": "subhead", "text": "What the Law Asks, and What It Doesn't" },
+    {
+      "type": "para",
+      "text": "The Highway Code's breakdown rules, last updated on gov.uk in October 2025, tell you to put a warning triangle at least 45 metres behind the car on an ordinary road, never on a motorway, and to wear light-coloured or fluorescent clothing by day and reflective clothing at night. The verb throughout is should. Nothing obliges a private driver here to carry either item. Cross the Channel and the tone changes: the RAC's France guidance, updated in March 2026, lists the warning triangle as a legal requirement along with a high-visibility vest for every occupant, kept in the cabin rather than the boot. British boots therefore tend to acquire this equipment the week a ferry is booked, and mislay it again by August."
+    },
+    {
+      "type": "para",
+      "text": "On a motorway the advice narrows sharply. Rule 277 is explicit: if you cannot reach the left-hand lane or a place of relative safety, and cannot get out and well away from moving traffic, you stay in the car with seat belts and hazard warning lights on and call 999. The glovebox toolkit is for the lay-by, the slip road and the supermarket car park. It is not for a live lane, and knowing which one you are in is the most valuable thing you can carry."
+    },
+    {
+      "type": "list",
+      "style": "bulleted",
+      "title": "The glovebox toolkit",
+      "items": [
+        "A jump pack with a built-in compressor. Auto Express's May 2026 test ran from £33 to £140, winner at £95. One device, the two commonest faults.",
+        "A spanner that fits your battery clamps. Sizes vary; establish which one yours takes in a driveway, in daylight.",
+        "A tyre plug kit, and the discipline to use it on the tread and nowhere else.",
+        "A canister of sealant as the fallback. The seven Auto Express tested in November 2025 cost £7.99 to £20, and none claims more than 6 mm.",
+        "A torch with its own batteries. The phone is your line to a recovery operator, not a work lamp.",
+        "Gloves. Wheel bolts and hot exhausts do not care about your weekend.",
+        "A hi-vis vest and a warning triangle: advised by the Highway Code here, legally required across much of the Continent.",
+        "A tyre pressure gauge and a foot pump. The pump still works when the 12-volt socket has nothing to give.",
+        "Water, for the driver rather than the radiator, and a litre of screenwash concentrate."
+      ]
+    },
+    {
+      "type": "para",
+      "text": "None of this is nostalgia for the boot-lid toolroll. It is an observation that the failure modes have not modernised at anything like the rate of the cars. A jump pack, a plug kit, a torch and the right spanner will not rescue a seized engine, and are not meant to. They cover the flat battery and the tread puncture, which between them account for the largest single share of everything both operators attend. The rest of the boot can go back to being empty."
+    },
+    {
+      "type": "note",
+      "text": "Prices are those published in Auto Express group tests dated November 2025 and May 2026, and will move. RAC and AA percentages describe their own call-out workload rather than the national car park; neither publishes a full annual table of causes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RAC warns against the ‘flat battery blues’ on ‘back to reality day’",
+      "publisher": "RAC",
+      "url": "https://www.rac.co.uk/drive/news/motoring-news/RAC-warns-against-flat-battery-blues/",
+      "date": "2025-12-31",
+      "note": "Battery as leading cause; 24% figure; Mullender quote"
+    },
+    {
+      "title": "The end of the humble spare: just 3% of new cars come with a back-up wheel in the boot as standard",
+      "publisher": "RAC",
+      "url": "https://media.rac.co.uk/pressreleases/the-end-of-the-humble-spare-just-3-percent-of-new-cars-come-with-a-back-up-wheel-in-the-boot-as-standard-3287315",
+      "date": "2023-11-20",
+      "note": "313 models, 28 brands; puncture call-outs without a spare"
+    },
+    {
+      "title": "Guide to spare wheels and space saver tyres",
+      "publisher": "The AA",
+      "url": "https://www.theaa.com/driving-advice/safety/non-standard-spare-wheels",
+      "date": "2017-02-03",
+      "note": "50 mph space-saver restriction and axle limits"
+    },
+    {
+      "title": "Best tyre repair fluids",
+      "publisher": "Auto Express",
+      "url": "https://www.autoexpress.co.uk/product-group-tests/368212/best-tyre-repair-fluids",
+      "date": "2025-11-03",
+      "note": "Sealant prices, 4 mm test hole, claimed puncture limits"
+    },
+    {
+      "title": "ALARM Annual Local Authority Road Maintenance Survey Report 2026",
+      "publisher": "Asphalt Industry Alliance",
+      "url": "https://www.asphaltuk.org/wp-content/uploads/ALARM-Survey-2026.pdf",
+      "date": "2026-03-17",
+      "note": "Backlog, resurfacing frequency, potholes, compensation claims"
+    },
+    {
+      "title": "Pothole pain persists: Vehicle breakdowns where poor roads were to blame rose 15% last year",
+      "publisher": "RAC",
+      "url": "https://media.rac.co.uk/pothole-pain-persists-vehicle-breakdowns-where-poor-roads-were-to-blame-rose-15-last-year",
+      "date": "2026-02-16",
+      "note": "26,048 pothole breakdowns in 2025, up 15% on 2024"
+    },
+    {
+      "title": "EV out of charge at all-time low",
+      "publisher": "The AA",
+      "url": "https://www.theaa.com/about-us/newsroom/ev-out-of-charge-all-time-low",
+      "date": "2024-07-16",
+      "note": "Out-of-charge share; tyres, wheels and 12V battery top 30%"
+    },
+    {
+      "title": "The Highway Code: Breakdowns and incidents (274 to 287)",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287",
+      "date": "2025-10-22",
+      "note": "Warning triangle at 45 metres; Rule 277 live-lane advice"
+    },
+    {
+      "title": "Top 16 tips for driving through France",
+      "publisher": "RAC",
+      "url": "https://www.rac.co.uk/drive/travel/driving-in-europe/top-tips-for-driving-through-france/",
+      "date": "2026-03-27",
+      "note": "Warning triangle and hi-vis vests legally required in France"
+    },
+    {
+      "title": "Best car jump starter packs",
+      "publisher": "Auto Express",
+      "url": "https://www.autoexpress.co.uk/best-car-jump-starter-packs",
+      "date": "2026-05-01",
+      "note": "Jump pack prices from £33 to £140; winner at £95"
+    }
+  ],
+  "related": ["oil-under-the-fingernails", "who-keeps-britain-moving", "sunday-car-every-day"]
+}

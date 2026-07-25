@@ -3,3 +3,6 @@ dist
 .wrangler
 .DS_Store
 *.local
+
+# Generated article pages (built from content/*.json by build/render-articles.mjs)
+/article/

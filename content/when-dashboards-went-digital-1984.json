@@ -1,0 +1,207 @@
+{
+  "slug": "when-dashboards-went-digital-1984",
+  "section": "The archive",
+  "kicker": "The archive · February ’84",
+  "title": "When Dashboards Went Digital",
+  "coverTitle": "When Dashboards Went Digital",
+  "standfirst": "Austin Rover gave the 1983 Maestro a talking, needle-free fascia, and Aston Martin had got there first with the Lagonda. Both were abandoned inside a decade. The reasons are the reasons touchscreens are now on trial.",
+  "coverBlurb": "The Maestro spoke 32 words in 15 languages and the Lagonda glowed in LED. Britain’s digital dashboards lasted barely a decade. Here is why.",
+  "briefTitle": "Why Britain’s talking dashboards of the 1980s lasted barely a decade",
+  "byline": "Eleanor Pyke",
+  "role": "Archive editor",
+  "dateline": "Cowley",
+  "date": "2026-07-25",
+  "archiveLabel": "February ’84",
+  "readingMinutes": 6,
+  "category": "archive",
+  "heroCaption": "The MG and Vanden Plas Maestro fascia: a digital speedometer, vacuum-fluorescent displays for revs, temperature and fuel, and a voice that spoke through the driver’s-side radio speaker.",
+  "keyFacts": [
+    { "label": "Maestro launched", "value": "1 March 1983, Cowley" },
+    { "label": "Voice unit", "value": "32 words, 15 languages" },
+    { "label": "Maestro Vanden Plas", "value": "£6,393 (March 1983)" },
+    { "label": "Maestros built at Cowley", "value": "605,411" }
+  ],
+  "body": [
+    {
+      "type": "dropcapPara",
+      "text": "Ordering a Vanden Plas Maestro in the spring of 1983 bought something no other British family hatchback could offer: instruments with no needles, and a fascia that answered back. Austin Rover launched the Maestro on 1 March 1983 and built it at Cowley, and it gave the two dearest versions in the seven-car range — the Vanden Plas 1.6 at £6,393 and the MG 1600 at £6,425 — a solid-state instrument pack running on two microprocessors, with a digital speedometer, vacuum-fluorescent displays for engine revs, water temperature and fuel level, and a synthesised voice speaking through the driver’s-side radio speaker."
+    },
+    {
+      "type": "para",
+      "text": "The voice ran to a 32-word vocabulary recorded in 15 languages, and it dealt in the small stuff: brake on, fasten seat belts, low fuel, low oil pressure. The instrument pack itself was commissioned late in the programme from Lucas and Smiths, on the reasoning that buyers would never see the Maestro’s electronic carburettor control or its high-technology wiring, but they could not miss a talking dashboard. Nothing about the choice of voice was scientific. Two men in the Sales Forecasting Department played cassettes from voice-over agencies on a portable player until they found one they liked."
+    },
+    {
+      "type": "quote",
+      "text": "Our most controversial decision was to go with a lady’s voice rather than a man’s and we picked Nicolette McKenzie (no relation to my boss) because she sounded warm, intelligible and not so authoritative that she would come over as admonishing.",
+      "speaker": "Richard Bremner, then a graduate trainee at Austin Rover, writing in 2023",
+      "sourceIndex": 1
+    },
+    {
+      "type": "para",
+      "text": "The Nicolette McKenzie attribution is one of those motoring stories that sounds like folklore and is not. Bremner, later a motoring journalist on Motor, helped choose her; the Telegraph named her at the time; the MG Owners’ Club records her in its model history. The New Zealand-born actress is a documented fact, not a saloon-bar legend."
+    },
+    { "type": "subhead", "text": "The Wedge Came First" },
+    {
+      "type": "para",
+      "text": "Aston Martin had beaten Cowley to it by seven years. William Towns’s wedge-shaped Lagonda Series 2 was the sensation of the 1976 London Motor Show, and it is credited as the first production car with a digital instrument panel — LED readouts and touch-sensitive switchgear in a hand-built saloon assembled at Newport Pagnell. The marque history by David Dowsey puts the development cost of the electronics alone at four times the budget for the entire car. Aston’s own register is blunter about what that money bought: fully digital instrumentation that took time and a great deal of money to get to function correctly."
+    },
+    {
+      "type": "para",
+      "text": "It showed. The car was unveiled in 1976 and real production did not begin until 1978; only 16 cars were finished in the first two years, and one a week was not achieved until 1980. Meanwhile the price ran away. The LEDs survived until October 1984, when they were replaced by three 5in cathode-ray tubes designed by Javelina and supplied by Clinton Electronics, a firm whose previous work included displays for the F-15 Eagle fighter programme. Those cars, too, had a synthesised voice, announcing low fuel, boot open and battery charge. Across every version of the wedge and the short-lived saloon that preceded it, 645 Lagondas were built."
+    },
+    {
+      "type": "figure",
+      "chart": "bars",
+      "title": "Aston Martin Lagonda list price, 1977–1985",
+      "subtitle": "Announced prices for the wedge-shaped Series 2",
+      "note": "Nominal prices as announced, not adjusted for inflation.",
+      "source": "astonmartins.com (Tim Cottingham), 2026",
+      "series": [
+        { "label": "May 1977", "value": 24570, "display": "£24,570" },
+        { "label": "October 1977", "value": 32630, "display": "£32,630" },
+        { "label": "April 1979", "value": 37500, "display": "£37,500" },
+        { "label": "November 1979", "value": 49933, "display": "£49,933" },
+        { "label": "March 1981", "value": 53500, "display": "£53,500" },
+        { "label": "June 1985", "value": 75000, "display": "£75,000", "highlight": true }
+      ]
+    },
+    { "type": "subhead", "text": "Cowley’s Computer-Age Car" },
+    {
+      "type": "para",
+      "text": "The Maestro’s dashboard mattered because the company was in no position to sell anything on charm. British Leyland had taken 40 per cent of the British market in the early 1970s and was struggling to hold 18 per cent by 1983. Cowley had been enlarged for the new car at a cost of £147m and fully robotised, 1,100 more workers were taken on from November 1982, and the plan was to be building around 500 cars a day by March. The Government agreed a further £100m injection into BL the day before the launch."
+    },
+    {
+      "type": "quote",
+      "text": "The task for the Maestro (and the LM11) is to get BL back to at least 25% of the market, without which it has little future as a volume car manufacturer.",
+      "speaker": "The Times, assessment published 8 January 1983",
+      "sourceIndex": 0
+    },
+    {
+      "type": "para",
+      "text": "The same report noted that Austin Rover planned to build the Maestro initially at 120,000 a year, implying a target of 6 to 7 per cent of the market, and that nothing much less would do. The opening went well enough: £50m of fleet orders within a day, sixth best-selling car in Britain by mid-August 1983 on 49,000 sales, and outright best-seller for the first ten days of September. Then it stalled. A strike that spring had already cost 19,000 cars in lost production, 9,000 of them Maestros. By 1989 the car was nineteenth in the sales charts, and the whole 1982–1994 run came to 605,411 cars."
+    },
+    {
+      "type": "statRow",
+      "items": [
+        { "value": "120,000", "label": "Maestros a year Austin Rover planned to build at Cowley", "source": "The Times, January 1983" },
+        { "value": "£147m", "label": "spent enlarging and robotising Cowley for the Maestro", "source": "AROnline, 2023" },
+        { "value": "605,411", "label": "Maestros built at Cowley between 1982 and 1994", "source": "The Telegraph, 2023" }
+      ]
+    },
+    { "type": "subhead", "text": "Why The Needles Came Back" },
+    {
+      "type": "para",
+      "text": "The received explanation for the retreat from digits is that the displays washed out in sunlight. The British criticism we can actually document from the period is different, and duller. Autocar found that the electronic fascia took a little getting used to, and observed that, mercifully, to anyone allergic to unsolicited instructions there was a restrict button. Motor’s objection, as the MG Owners’ Club summarises it, was that a system which told you to fasten a belt you had already fastened guaranteed the voice control stayed off. This newspaper’s rival at the Telegraph was less polite still, complaining that Nicolette was becoming a bit of a nag bag."
+    },
+    {
+      "type": "para",
+      "text": "Behind the jokes sat a harder problem. The electronic gadgetry added close to £200 to the price of a Maestro, about £980 in today’s money, and the early dashboards were inaccurate and prone to premature failure. Owners reported low oil pressure warnings triggered by bumps in the road. A needle that flickers is understood at a glance as a needle that flickers; a voice that states a fault is either right or discredited, and there is no middle setting. Austin Rover drew the obvious conclusion quickly: the synthesiser had ceased to be available by the 1985 model year."
+    },
+    {
+      "type": "pullquote",
+      "text": "A needle that flickers is understood at a glance. A voice that states a fault is either right or discredited."
+    },
+    {
+      "type": "table",
+      "title": "British cars that swapped needles for digits",
+      "source": "astonmartins.com, The Telegraph and Auto Express, 2015–2026",
+      "columns": ["Car", "Instruments", "Digital pack offered", "Price when new"],
+      "rows": [
+        ["Aston Martin Lagonda", "LED, then triple 5in CRT from October 1984", "1978–1986", "£49,933 (November 1979)"],
+        ["Austin Maestro Vanden Plas", "Solid-state, vacuum-fluorescent, talking", "1983–1985", "£6,393 (March 1983)"],
+        ["MG Maestro 1600", "Solid-state, vacuum-fluorescent, talking", "1983–1985", "£6,425 (March 1983)"],
+        ["Vauxhall Astra GTE Mk2", "LCD with bar-graph gauges", "1985–1991", "£7,344"]
+      ]
+    },
+    {
+      "type": "para",
+      "text": "The list is short, and one entry on it did rather well. It is worth correcting a common assumption here: the Mk1 Astra GTE of 1983 did not have a digital pack. Its successor did. The Astra Mk2 reached British showrooms on 17 October 1984, built at a re-tooled Ellesmere Port, and the GTE’s party piece was a full LCD dashboard inspired by Opel’s Tech 1 concept, with a digital speedometer, bar-graph gauges for temperature, fuel, oil pressure and volts, and a check control covering six fluid and lamp functions. Analogue dials were technically on the options list. Almost no British buyer chose them, and the digital pack ran to 1991."
+    },
+    { "type": "subhead", "text": "The Same Argument, Forty Years On" },
+    {
+      "type": "para",
+      "text": "Euro NCAP announced its 2026 protocols on 26 November 2025, calling the update the largest revision of its rating since the overall star system arrived in 2009. The first of four new stages of safety, Safe Driving, introduces an assessment of the human-machine interface, “evaluating the placement, clarity, and ease of use of essential controls — including the availability of physical buttons for commonly used functions, which consumer feedback suggests can reduce distraction”. Precision matters: this awards points within a rating, it does not outlaw a screen."
+    },
+    {
+      "type": "para",
+      "text": "Which is roughly where 1984 left the question. Cowley did not abandon digits because a regulator told it to, and Ellesmere Port kept them for seven years because customers liked them. Both plants were answering the same complaint from the same drivers, and both had already built the answer into the hardware. The Maestro’s voice went by the 1985 model year and the Astra’s bar graphs lasted until 1991. What outlived all of it was the least glamorous component Austin Rover fitted to the thing: the off switch."
+    },
+    {
+      "type": "note",
+      "text": "Period prices converted to June 2026 money using the Office for National Statistics Retail Prices Index (all items, series CHAW, dataset MM23), with pre-1987 index values chained from the ONS annual RPI change series. On that basis £1 in 1983 is worth about £4.90 today. £6,393 in March 1983 is about £31,400, £6,425 about £31,500, and the Lagonda’s £75,000 of June 1985 about £330,000. Figures rounded to the nearest £100."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The cars : Austin Maestro (LC10) development story",
+      "publisher": "AROnline",
+      "url": "https://www.aronline.co.uk/cars/austin/maestro/lc10-development-story/",
+      "date": "2023-02-27",
+      "note": "Lucas and Smiths instrument pack, 32 words in 15 languages, Cowley investment, The Times of 8 January 1983"
+    },
+    {
+      "title": "I was there : Austin Maestro memories",
+      "publisher": "AROnline",
+      "url": "https://www.aronline.co.uk/opinion/i-was-there/richard-bremner-maestro/",
+      "date": "2023-03-04",
+      "note": "First-hand account of selecting the synthesised voice"
+    },
+    {
+      "title": "When British Leyland led the world with the ‘talking’ Austin Maestro",
+      "publisher": "The Daily Telegraph",
+      "url": "https://www.telegraph.co.uk/cars/classic/when-british-leyland-led-world-talking-austin-maestro/",
+      "date": "2023-03-05",
+      "note": "Launch prices, 605,411 total, period Telegraph reaction, voice dropped for 1985"
+    },
+    {
+      "title": "MG Maestro 1600",
+      "publisher": "The MG Owners’ Club",
+      "url": "https://www.mgownersclub.co.uk/mg-guides/saloons/1985-mg-maestro-1600",
+      "date": "2026",
+      "note": "Autocar and Motor reaction, £200 premium, premature dashboard failures"
+    },
+    {
+      "title": "Aston Martin Lagonda Series 2 (V540 and V580)",
+      "publisher": "astonmartins.com (Tim Cottingham)",
+      "url": "https://astonmartins.com/car/am-lagonda-series-2-v540-and-v580/",
+      "date": "2026",
+      "note": "Price ladder 1977–1985, LED to October 1984, Javelina and Clinton Electronics CRTs"
+    },
+    {
+      "title": "Aston Martin Lagonda",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_Lagonda",
+      "date": "2026",
+      "note": "Newport Pagnell assembly, 645 built, first digital panel and electronics cost, citing Dowsey (2010)"
+    },
+    {
+      "title": "Vauxhall Astra (T85) development story",
+      "publisher": "AROnline",
+      "url": "https://www.aronline.co.uk/cars/vauxhall/astra/t85-development-story/",
+      "date": "2025",
+      "note": "GTE LCD dashboard, bar-graph gauges, Ellesmere Port, 17 October 1984 UK launch"
+    },
+    {
+      "title": "Fast Astras: 30 years of Vauxhall’s hot hatchback",
+      "publisher": "Auto Express",
+      "url": "https://www.autoexpress.co.uk/vauxhall/astra/93714/fast-astras-30-years-of-vauxhalls-hot-hatchback",
+      "date": "2015-12-11",
+      "note": "Mk1 and Mk2 GTE production years and prices when new"
+    },
+    {
+      "title": "Euro NCAP announces 2026 protocol changes to tackle modern driving risks",
+      "publisher": "Euro NCAP",
+      "url": "https://www.euroncap.com/press-media/euro-ncap-announces-2026-protocol-changes-to-tackle-modern-driving-risks/",
+      "date": "2025-11-26",
+      "note": "Safe Driving stage and the new human-machine interface assessment"
+    },
+    {
+      "title": "RPI All Items Index: Jan 1987=100 (series CHAW, dataset MM23)",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/chaw/mm23",
+      "date": "2026-07-22",
+      "note": "Inflation series used for all present-day price equivalents"
+    }
+  ],
+  "related": ["where-the-needle-lives", "small-car-revolution-1963", "sunday-car-every-day"]
+}

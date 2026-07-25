@@ -1,0 +1,242 @@
+{
+  "slug": "midnight-motor-club",
+  "section": "Culture",
+  "kicker": "Culture · After dark",
+  "title": "The Midnight Motor Club Rides Again",
+  "coverTitle": "The Midnight Motor Club Rides Again",
+  "standfirst": "Organised car meets sit on top of a historic vehicle sector the Federation valued at £7.3 billion a year in 2025. The unorganised kind attracts High Court injunctions and £100 fines. Both of those things are true.",
+  "coverBlurb": "One kind of car meet fills the NEC and pays wages. The other gets an injunction. Telling them apart is the whole argument.",
+  "briefTitle": "Why Britain welcomes one sort of car meet and injuncts the other",
+  "byline": "Dev Chatterjee",
+  "role": "Culture correspondent",
+  "dateline": "Warwickshire",
+  "date": "2026-07-25",
+  "readingMinutes": 6,
+  "category": "culture",
+  "heroCaption": "The welcomed meet keeps licensing hours; the contested one begins after the car park empties.",
+  "keyFacts": [
+    { "label": "Historic vehicle sector", "value": "£7.3 billion a year (FBHVC, 2025)" },
+    { "label": "Jobs supported", "value": "34,500 (FBHVC, 2025)" },
+    { "label": "Historic vehicles registered", "value": "1,934,178 (FBHVC, 2025)" },
+    { "label": "Young-driver KSI, 2024", "value": "4,740 in collisions involving a driver aged 17–24 (DfT)" },
+    { "label": "Seizure without prior warning", "value": "In force since 29 June 2026" }
+  ],
+  "body": [
+    {
+      "type": "dropcapPara",
+      "text": "Houndshill House stands above the Banbury Road at Ettington, a few miles south of Stratford-upon-Avon, and its car park functions as a form of publishing. Caffeine & Machine took the building on in 2018 and now runs three sites: The Hill here in Warwickshire, The Bowl in Bedfordshire, opened on 14 September 2023, and The Hut in Hampshire. The Hill opens at eight in the morning and closes at ten at night, seven days a week. That last detail matters more than it looks."
+    },
+    {
+      "type": "para",
+      "text": "The argument about car meets in Britain is not really about cars. It is about hours, and about permission. A gathering that ends when the kitchen shuts is a hospitality business with a good Instagram account. The same cars in a retail park at one in the morning are, in the language of a High Court order, a street cruise."
+    },
+    { "type": "subhead", "text": "The Welcomed Half" },
+    {
+      "type": "para",
+      "text": "Twenty-five miles east, Bicester Motion occupies what it puts at 444 acres of the former RAF Bicester, an airfield that opened in 1926 and closed in 1976. Historic England placed the site on its at-risk register in 2008; the current owners say 99% of the buildings have since been restored or brought back into use, and Bicester Heritage reached full occupancy with its fiftieth specialist business in October 2022. The Sunday Scramble began there in 2014 as a cars-and-coffee morning. Its October 2026 edition sold out in 22 hours, which Bicester Motion called the second fastest in the event's twelve-year history. April's went in eleven."
+    },
+    {
+      "type": "para",
+      "text": "Goodwood's Breakfast Club has run since 2006 and is twenty this season: four Sundays at the Motor Circuit, free on a pre-registered ticket, with a voluntary donation invited at the gate. Tomorrow's is GRRC Sunday. Higher up the calendar, the Lancaster Insurance Classic Motor Show at the NEC drew 72,738 visitors across three days in November 2025, against 71,520 in 2024, with more than 310 club stands over seven halls. This is not a fringe."
+    },
+    {
+      "type": "statRow",
+      "items": [
+        { "value": "4.3m", "label": "adults who attended a historic vehicle event in the previous year", "source": "FBHVC, 2025" },
+        { "value": "72,738", "label": "visitors to the Classic Motor Show at the NEC over three days", "source": "Classic Motor Show, 2025" },
+        { "value": "22 hours", "label": "for the October 2026 Bicester Scramble to sell out", "source": "Bicester Motion, 2026" }
+      ]
+    },
+    { "type": "subhead", "text": "What The Sector Is Worth" },
+    {
+      "type": "para",
+      "text": "The Federation of British Historic Vehicle Clubs, which represents more than 500 clubs and 51 museums, published its latest National Historic Vehicle Survey on 20 October 2025. Fieldwork ran from February to May 2025 and drew more than 19,900 responses, collected by Turquoise Thinking. The headline claims are £7.3 billion a year to the UK economy, 2,700 specialist businesses and 34,500 jobs. These are the sector's own figures rather than an independent audit. The vehicles barely move: 837 miles a year on average, and 0.2% of all UK road mileage."
+    },
+    {
+      "type": "table",
+      "title": "The Historic Vehicle Sector By Its Own Count",
+      "source": "Federation of British Historic Vehicle Clubs, 2025",
+      "columns": ["Measure", "2025 survey"],
+      "rows": [
+        ["Historic vehicles registered with the DVLA", "1,934,178"],
+        ["Estimated owners in the UK", "690,777"],
+        ["Contribution to the UK economy", "£7.3 billion a year"],
+        ["Specialist businesses", "2,700"],
+        ["Jobs supported", "34,500"],
+        ["Average annual mileage per vehicle", "837 miles"],
+        ["Share of all UK road mileage", "0.2%"]
+      ]
+    },
+    {
+      "type": "para",
+      "text": "Two numbers deserve more attention than the headline. The first is 4.3 million, the Federation's estimate of adults who attended a historic vehicle event in the previous year, which it puts at double the 2020 figure. The second is 66, the average age of an owner. The 2020 survey found 1.5 million historic vehicles and a £7.2 billion contribution; five years on the fleet has grown by some 400,000 and the money has barely moved."
+    },
+    {
+      "type": "quote",
+      "text": "The average owner is now in their sixties, and we urgently need to inspire and train the next generation.",
+      "speaker": "David Whale, Chairman, Federation of British Historic Vehicle Clubs",
+      "sourceIndex": 0
+    },
+    {
+      "type": "pullquote",
+      "text": "A meet that ends when the kitchen shuts is a business. The same cars at one in the morning are a cruise."
+    },
+    { "type": "subhead", "text": "The Contested Half" },
+    {
+      "type": "para",
+      "text": "Birmingham City Council obtained an interim injunction against street cruising across its entire boundary on 22 December 2022, granted by Mrs Justice Hill with a power of arrest attached. Freedman J confirmed it on 13 February 2023, the definitions were narrowed that May, Julian Knowles J continued it on 27 February 2024 and Ritchie J again on 26 February 2025. Wolverhampton, Sandwell and Walsall hold a parallel order across their whole boroughs, granted on 27 February 2024, which reaches organisers, publicists and spectators as well as drivers. Dudley, an original claimant, has stepped back and uses a Public Spaces Protection Order instead."
+    },
+    {
+      "type": "para",
+      "text": "Breach is contempt of court, and the courts have not treated it as a technicality. Mohammad Shabbir joined a cruise in Birmingham on 5 February 2023, driving a Toyota Yaris at more than 60mph in a 40 limit. On 30 August 2023 Her Honour Judge Emma Kelly gave him 31 days' imprisonment, suspended for twelve months."
+    },
+    {
+      "type": "quote",
+      "text": "Breaching a High Court injunction by joining a street cruise as a driver and thereby driving on public roads in a busy urban area at speed is so serious that only a custodial penalty will suffice.",
+      "speaker": "Her Honour Judge Emma Kelly, sentencing in Birmingham City Council v Shabbir",
+      "sourceIndex": 4
+    },
+    {
+      "type": "para",
+      "text": "Beneath the injunctions sits a cheaper, faster layer. A Public Spaces Protection Order under the Anti-social Behaviour, Crime and Policing Act 2014 turns specified conduct in a specified place into a criminal offence; Home Office guidance revised in July 2025 caps the fixed penalty at £100 and the fine on conviction at level 3. Trafford Council used its order after a car meet in March 2025: 46 people dealt with, 29 by £100 notices and 17 fined between £408 and £1,780, £14,921 in all. Wokingham Borough Council records 144 reported incidents and 73 penalty notices in three years. Milton Keynes says its order has been used against more than 400 instances of dangerous or disruptive driving since 2022."
+    },
+    {
+      "type": "figure",
+      "chart": "bars",
+      "title": "Reported Falls In Car-Cruising Complaints",
+      "subtitle": "Reductions claimed by the authorities holding the orders",
+      "note": "Each figure counts complaints or reports received, not offences proved, and the comparison periods differ.",
+      "source": "Local Government Lawyer and Wokingham Borough Council, 2025",
+      "series": [
+        { "label": "Birmingham (injunction)", "value": 52, "display": "52%", "highlight": true },
+        { "label": "Wokingham (PSPO)", "value": 41, "display": "41%" },
+        { "label": "Black Country (injunction)", "value": 38, "display": "38%" }
+      ]
+    },
+    {
+      "type": "note",
+      "text": "Writing in Local Government Lawyer in September 2025, Shabinah Ladha of St Ives Chambers reported that breaches had been dealt with by committal in each of the 30 cases to reach the court, and that none of those put through committal proceedings became repeat offenders."
+    },
+    { "type": "subhead", "text": "The Powers, Precisely" },
+    {
+      "type": "para",
+      "text": "On most nights none of that is what a driver actually meets. Three powers do the ordinary work, and all three are routinely described inaccurately."
+    },
+    {
+      "type": "list",
+      "style": "numbered",
+      "items": [
+        "Section 59 of the Police Reform Act 2002. A constable in uniform with reasonable grounds to believe a vehicle is being used in a manner that contravenes section 3 or section 34 of the Road Traffic Act 1988, and that is causing or is likely to cause alarm, distress or annoyance to the public, may order the driver to stop and may seize and remove the vehicle. The officer may enter premises to do it, but not a private dwelling house. Since 29 June 2026 the requirement to warn first has gone: the Crime and Policing Act 2026 omitted subsections (4) and (5).",
+        "Section 34 of the Road Traffic Act 1988. It is an offence to drive a mechanically propelled vehicle without lawful authority on common land, moorland or land of any other description not forming part of a road, or on a footpath, bridleway or restricted byway. Emergencies are excepted, as is driving on land within fifteen yards of a road for the sole purpose of parking.",
+        "Dispersal. The power in use is section 35 of the Anti-social Behaviour, Crime and Policing Act 2014, which replaced the older section 30 orders. An inspector or above must authorise it in writing for a defined locality and for no more than 48 hours; a uniformed constable can then direct someone to leave and not return for up to 48 hours."
+      ]
+    },
+    { "type": "subhead", "text": "Night, Honestly" },
+    {
+      "type": "para",
+      "text": "None of this would matter if the risk were imaginary, and it is not. The Department for Transport counted 1,602 road deaths in Great Britain in 2024, in figures published on 25 September 2025. Its younger-driver factsheet for the same year records 4,740 casualties killed or seriously injured in collisions involving at least one car driver aged 17 to 24, of whom 1,376 were the young drivers themselves. A male driver in that band is four times as likely to be killed or seriously injured as any driver aged 25 or over."
+    },
+    {
+      "type": "para",
+      "text": "The timing cuts both ways. Those casualties peak on weekdays between four and seven in the afternoon, which is the commute rather than a meet. But as a proportion of all car collisions they are highest in the late evening and early morning. Passengers make up 21% of the killed and seriously injured in younger-driver collisions against 14% elsewhere, and 49% of those casualties happen on rural roads. Of car occupants killed in the evening and at night, 39% were not wearing a seatbelt, against 17% by day."
+    },
+    {
+      "type": "statRow",
+      "items": [
+        { "value": "1,602", "label": "road deaths in Great Britain in 2024", "source": "DfT, 2025" },
+        { "value": "4,740", "label": "KSI casualties in collisions involving a driver aged 17–24", "source": "DfT, 2025" },
+        { "value": "4×", "label": "the KSI risk of a male driver aged 17–24 against all drivers 25 and over", "source": "DfT, 2025" }
+      ]
+    },
+    {
+      "type": "para",
+      "text": "Northern Ireland has decided to legislate against the hours themselves. On 27 January 2026 the Infrastructure Minister, Liz Kimmins, confirmed that Graduated Driver Licensing starts on 1 October 2026, calling it “the most significant reform to driver licensing and testing in almost 70 years”. It brings a six-month minimum learning period, R plates for two years, passenger limits for the newly qualified and a six-month night-time driving restriction for drivers under 24. Its case rests on one ratio: drivers aged 17 to 23 were involved in 24% of the province's fatal and serious collisions in 2024 while holding 8% of licences. Great Britain has no equivalent scheme."
+    },
+    { "type": "subhead", "text": "Why After Dark At All" },
+    {
+      "type": "para",
+      "text": "The reasons people gather at night are dull and entirely legible. The roads are empty. Shifts end. Somebody who works Saturdays cannot get to a Sunday Scramble, and somebody who cannot afford a 1985 Escort has little reason to visit the NEC to look at one. A venue that closes at ten leaves four hours of darkness with nowhere in them. The welcomed calendar is almost wholly diurnal — Breakfast Club is in the name — while the age group the Federation says it must recruit is the one most likely to be free at eleven."
+    },
+    {
+      "type": "para",
+      "text": "The honest position is uncomfortable for everyone. A movement claiming £7.3 billion a year cannot pretend that nothing happens in its name at two in the morning. Equally, the orders are drawn wide: the Black Country injunction reaches spectators who attend expecting racing, and proving what somebody expected is not the same as proving what they did. The Federation's average owner is 66. The drivers appearing before the High Court are mostly not, and they are the same people the sector says it needs."
+    },
+    {
+      "type": "para",
+      "text": "Ettington's lights go out at ten. Nothing has been built for what happens at eleven."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Britain's love of historic vehicles powers £7.3bn boost to the UK economy",
+      "publisher": "Federation of British Historic Vehicle Clubs",
+      "url": "https://www.fbhvc.co.uk/news/article/britains-love-of-historic-vehicles-powers-73-billion-boost-to-the-uk-economy",
+      "date": "2025-10-20",
+      "note": "2025 survey headline figures and the Whale quotation"
+    },
+    {
+      "title": "National Historic Vehicle Survey 2025",
+      "publisher": "Federation of British Historic Vehicle Clubs",
+      "url": "https://www.fbhvc.co.uk/survey",
+      "date": "2025",
+      "note": "Methodology, DVLA registrations, owner numbers, mileage"
+    },
+    {
+      "title": "FBHVC National Historic Vehicle Survey reveals significant contribution to UK economy",
+      "publisher": "Federation of British Historic Vehicle Clubs",
+      "url": "https://www.fbhvc.co.uk/news/article/fbhvc-national-historic-vehicle-survey-reveals-significant-contribution-to-uk-economy",
+      "date": "2020-11-17",
+      "note": "2020 comparison: 1.5 million vehicles, £7.2 billion"
+    },
+    {
+      "title": "October 2026 Scramble sells out",
+      "publisher": "Bicester Motion",
+      "url": "https://bicestermotion.com/latest/october-2026-scramble-sells-out",
+      "date": "2026-04-30",
+      "note": "Sell-out times, twelve-year history, RAF Bicester 1926–1976"
+    },
+    {
+      "title": "Committal for Contempt of Court: Birmingham City Council -v- Shabbir",
+      "publisher": "Judiciary of England and Wales",
+      "url": "https://www.judiciary.uk/judgments/committal-for-contempt-of-court-birmingham-city-council-v-shabbir/",
+      "date": "2023-08-30",
+      "note": "Sentence and sentencing remarks"
+    },
+    {
+      "title": "Imposing the brakes on car cruising",
+      "publisher": "Local Government Lawyer",
+      "url": "https://www.localgovernmentlawyer.co.uk/transport-and-highways/387-transport-and-highways-features/62173-imposing-the-brakes-on-car-cruising",
+      "date": "2025-09-11",
+      "note": "Injunction timeline, complaint reductions, committal figures"
+    },
+    {
+      "title": "Car meet attendees fined nearly £15k over public space protection order breach",
+      "publisher": "Local Government Lawyer",
+      "url": "https://www.localgovernmentlawyer.co.uk/community-safety/393-community-safety-news/61955-car-meet-attendees-fined-nearly-15k-over-public-space-protection-order-breach",
+      "date": "2025-08-18",
+      "note": "Trafford PSPO fines after a March 2025 car meet"
+    },
+    {
+      "title": "Anti-social behaviour powers: statutory guidance for frontline professionals",
+      "publisher": "Home Office",
+      "url": "https://assets.publishing.service.gov.uk/media/68cacba7995dfd01bff0c027/2025_ASB_Statutory_Guidance_updates_final_version_1.pdf",
+      "date": "2025-07",
+      "note": "PSPO penalties and section 35 dispersal mechanics"
+    },
+    {
+      "title": "Police Reform Act 2002, Section 59",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/30/section/59",
+      "date": "2026",
+      "note": "Seizure conditions and the 29 June 2026 amendment"
+    },
+    {
+      "title": "Reported road casualties in Great Britain: younger driver factsheet, 2024",
+      "publisher": "Department for Transport",
+      "url": "https://www.gov.uk/government/statistics/reported-road-casualties-great-britain-older-and-younger-driver-factsheets-2024/reported-road-casualties-in-great-britain-younger-driver-factsheet-2024",
+      "date": "2025-09-25",
+      "note": "Young-driver KSI totals, relative risk, time-of-day pattern"
+    }
+  ],
+  "related": ["sunday-car-every-day", "who-keeps-britain-moving", "getting-a-little-lost"]
+}

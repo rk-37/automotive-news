@@ -1,0 +1,243 @@
+{
+  "slug": "where-the-needle-lives",
+  "section": "Machines",
+  "kicker": "Machines · Mechanical",
+  "title": "Where the Needle Ought to Live",
+  "coverTitle": "Where the Needle Ought to Live",
+  "standfirst": "Euro NCAP’s 2026 protocols score cars on whether a driver can find the indicators, the horn and the wipers by hand. Volkswagen has already conceded the argument. The rev counter is a separate case, and a fair one.",
+  "coverBlurb": "The safety establishment has put it in writing: cars need switches a driver can find without looking. A Swedish stopwatch, a British simulator and Volkswagen’s design chief agree.",
+  "briefTitle": "Euro NCAP now scores physical controls, and the industry has stopped arguing",
+  "byline": "Iris Calloway",
+  "role": "Machines editor",
+  "dateline": "London",
+  "date": "2026-07-25",
+  "readingMinutes": 6,
+  "category": "machines",
+  "heroCaption": "Switchgear a hand can find without help from the eye: the arrangement Euro NCAP’s 2026 protocols now reward.",
+  "keyFacts": [
+    { "label": "Euro NCAP, from 2026", "value": "Five functions need physical controls for five stars" },
+    { "label": "Reaction time, CarPlay by touch", "value": "57% slower (TRL, 2020)" },
+    { "label": "Fastest in Swedish switch test", "value": "2005 Volvo V70, 10.0 seconds" },
+    { "label": "Slowest of the eleven", "value": "MG Marvel R, 44.9 seconds" },
+    { "label": "Mazda MX-5 Prime-Line", "value": "£28,585 on the road, February 2026" }
+  ],
+  "body": [
+    {
+      "type": "dropcapPara",
+      "text": "Eleven modern cars were driven along an airfield in Sweden at 110 km/h in the summer of 2022 while their drivers attempted four ordinary things: switch on the seat heater and raise the temperature two degrees, change radio station, reset the trip meter, then dim the instrument lighting and switch off the centre screen. The Swedish magazine Vi Bilägare timed them all. A 2005 Volvo V70, brought as a reference, finished the lot in 10.0 seconds and 306 metres."
+    },
+    {
+      "type": "para",
+      "text": "The worst of the eleven, an MG Marvel R, needed 44.9 seconds and 1,372 metres: four-fifths of a mile consumed while its driver worked through menus. Vi Bilägare repeated the exercise in July 2026 at Lunda airfield near Uppsala with ten newer cars. The average distance covered had risen, from 756 metres in 2022 to 813 metres. The best of the 2026 field, a Volvo XC60, took 485 metres. The V70’s 306 metres remains unbeaten."
+    },
+    {
+      "type": "figure",
+      "chart": "bars",
+      "title": "Seconds to complete four routine tasks at 110 km/h",
+      "subtitle": "Selected cars from a field of eleven, plus a 2005 reference car",
+      "note": "Tasks: seat heater and temperature, radio station change, trip meter reset, instrument dimming and screen off.",
+      "source": "Vi Bilägare, 2022",
+      "series": [
+        { "label": "Volvo V70 (2005)", "value": 10.0, "display": "10.0 sec", "highlight": true },
+        { "label": "Dacia Sandero", "value": 13.5, "display": "13.5 sec" },
+        { "label": "Volvo C40", "value": 13.7, "display": "13.7 sec" },
+        { "label": "Tesla Model 3", "value": 23.5, "display": "23.5 sec" },
+        { "label": "Volkswagen ID.3", "value": 25.7, "display": "25.7 sec" },
+        { "label": "BMW iX", "value": 30.4, "display": "30.4 sec" },
+        { "label": "MG Marvel R", "value": 44.9, "display": "44.9 sec" }
+      ]
+    },
+    {
+      "type": "subhead",
+      "text": "What Euro NCAP Has Written Down"
+    },
+    {
+      "type": "para",
+      "text": "Euro NCAP is a European consumer testing programme, not a British regulator. Its stars carry no legal force here and never have. What they carry is commercial weight, in fleet policy and in advertising small print. On 26 November 2025 the programme announced the largest revision to its rating system since the overall star rating arrived in 2009: four assessment stages, each scored out of 100, with minimum thresholds in every stage governing the star count. Inside the first, Safe Driving, sits a new assessment of the human-machine interface, judging the placement, clarity and ease of use of essential controls, including whether commonly used functions have physical buttons."
+    },
+    {
+      "type": "para",
+      "text": "That is the institutional wording. Euro NCAP was blunter two years earlier: the European Transport Safety Council reported in March 2024 that the programme would require dedicated physical controls for five things from January 2026, namely the indicators, hazard lights, horn, windscreen wipers and emergency eCall function. Bury any of them in a touchscreen and five stars go out of reach."
+    },
+    {
+      "type": "quote",
+      "text": "The overuse of touchscreens is an industry-wide problem, with almost every vehicle-maker moving key controls onto central touchscreens.",
+      "speaker": "Matthew Avery, director of strategic development, Euro NCAP",
+      "sourceIndex": 1
+    },
+    {
+      "type": "para",
+      "text": "The reasoning is mechanical, not aesthetic. A switch has a fixed position, a shape and an end-stop, all findable by hand. Glass has none of the three, so the eye must do the finding."
+    },
+    {
+      "type": "subhead",
+      "text": "The British Evidence"
+    },
+    {
+      "type": "para",
+      "text": "The most useful measurement of that cost was made in Berkshire. IAM RoadSmart, with the FIA Foundation and the Rees Jeffreys Road Fund, commissioned the Transport Research Laboratory to establish what happens when drivers operate Android Auto and Apple CarPlay. TRL’s report, PPR948, is dated 31 January 2020. Forty drivers, all holding full UK licences, each completed three runs of one route in TRL’s DigiCar simulator: no interaction, voice control only, touch only. Twenty used Android Auto, twenty CarPlay."
+    },
+    {
+      "type": "para",
+      "text": "Choosing music through Spotify by touch raised mean reaction time to a visual stimulus by 57 per cent on CarPlay and 53 per cent on Android Auto. TRL set those numbers against its own earlier work on the same simulated route. A hand-held telephone call had produced a 45.9 per cent increase, in 2002. Sending a text message, 34.7 per cent, in 2008. Cannabis, 21 per cent, in 2000. The legal alcohol limit, 12.4 per cent, in 2002."
+    },
+    {
+      "type": "statRow",
+      "items": [
+        { "value": "57%", "label": "slower reaction using CarPlay by touch to select music", "source": "TRL for IAM RoadSmart, 2020" },
+        { "value": "45.9%", "label": "slower reaction on a hand-held telephone call", "source": "TRL, 2002" },
+        { "value": "12.4%", "label": "slower reaction at the legal alcohol limit", "source": "TRL, 2002" }
+      ]
+    },
+    {
+      "type": "para",
+      "text": "At motorway speeds that amounted to between 18.7 and 24.9 additional metres of stopping distance, or four to five car lengths. Eye tracking showed touch control pushing the summed time spent looking away from the road past 12 seconds on almost every task, outside the guidance issued by NHTSA, the American federal agency, the only published benchmark available. Voice control stayed inside it. Drivers also underestimated how long they had looked away."
+    },
+    {
+      "type": "note",
+      "text": "TRL’s work was a driving simulator experiment with 40 completed participants, not a road trial. The report cautions that its comparisons with earlier alcohol, cannabis and telephone studies span two decades, different samples and different response mechanisms. The direction of the finding is solid; the precise multiples are indicative."
+    },
+    {
+      "type": "subhead",
+      "text": "The Retreat"
+    },
+    {
+      "type": "para",
+      "text": "Volkswagen went furthest into the glass and has been most explicit about coming back out. Its design chief, Andreas Mindt, told Autocar in March 2025 that five functions would return to physical switchgear below the display, on every car the company builds."
+    },
+    {
+      "type": "quote",
+      "text": "From the ID.2all onwards, we will have physical buttons for the five most important functions – the volume, the heating on each side of the car, the fans and the hazard light – below the screen. They will be in every car that we make from now on. We understood this.",
+      "speaker": "Andreas Mindt, design chief, Volkswagen",
+      "sourceIndex": 5
+    },
+    {
+      "type": "para",
+      "text": "Mindt added that Volkswagen would “never, ever make this mistake anymore”, that the steering wheel would get physical buttons again, and that “it’s a car. It’s not a phone: it’s a car.” The first models with the revised cabin arrive in 2026. The concession is narrow and worth stating precisely: not that screens are bad, but that a screen should never be the only route to a function a driver needs in a hurry."
+    },
+    {
+      "type": "pullquote",
+      "text": "Attention is a fixed budget. A screen spends it faster than a switch, and the industry has stopped arguing the point."
+    },
+    {
+      "type": "subhead",
+      "text": "The Owners Got There First"
+    },
+    {
+      "type": "para",
+      "text": "British owners had been marking the industry down before Euro NCAP put anything on paper. Auto Express reported in June 2026 that its Driver Power scores for in-car technology had fallen year on year: overall infotainment satisfaction from 88.9 per cent in 2024 to 84.6 in 2025 and 83.5 in 2026. These are ratings from a self-selecting owner survey, not measurements, and remain high in absolute terms. The gradient is the point."
+    },
+    {
+      "type": "table",
+      "title": "Driver Power satisfaction with in-car technology",
+      "source": "Auto Express Driver Power, 2026",
+      "columns": ["Measure", "2024", "2026"],
+      "rows": [
+        ["Infotainment, overall", "88.9%", "83.5%"],
+        ["Balance of touch-sensitive and physical controls", "89.1%", "84.0%"],
+        ["User-friendliness", "87.8%", "81.4%"]
+      ]
+    },
+    {
+      "type": "subhead",
+      "text": "Why The Rev Counter Is A Fair Casualty"
+    },
+    {
+      "type": "para",
+      "text": "None of the above applies to the tachometer. The rev counter earned its central place because the driver of a geared petrol engine needed two things the speedometer could not supply: whether the engine was in its useful band, and how close the next change of gear had come. Remove the gearbox and the question evaporates. An electric motor driving through a single-speed reduction gear turns at a fixed multiple of road speed, which makes a needle tracking motor revolutions a decorative second speedometer. State of charge, energy flowing out and back, and predicted range answer the questions an electric driver has. That deletion has a reason behind it. The heater dial has no comparable defence, and never did."
+    },
+    {
+      "type": "para",
+      "text": "Controls of the old kind are still on sale in Britain, though the list is short. Mazda’s UK price and specification guide dated 16 February 2026 opens the MX-5 range at £28,585 on the road and closes it at £38,015 for the 184PS Homura RF. The range includes climate control air conditioning, a separate volume dial and a rotary Multimedia Commander between the seats for the 8.8-inch display. Mazda’s own copy makes the safety case in almost the terms Euro NCAP now uses: the controller’s “tactile feel plays to the senses allowing for ease of use whilst on the move, and more importantly, allows you to keep your eyes on the road.” That is marketing, and it is also the argument."
+    },
+    {
+      "type": "subhead",
+      "text": "The Law Is Vaguer Than The Rating"
+    },
+    {
+      "type": "para",
+      "text": "British law here is far less settled than either the rating or the research. The hand-held rules were tightened on 25 March 2022, since when a driver may not use a hand-held device for any purpose at the wheel. The fixed penalty is £200 and six points, and a driver who passed within two years loses their licence."
+    },
+    {
+      "type": "para",
+      "text": "The offence turns on holding. A screen bolted into the dashboard is not held, so prodding it breaks no dedicated law, however long the prodding takes. What remains is the general duty, and the Highway Code is instructive about its own limits. Rule 149 carries a MUST NOT for hand-held devices, citing sections 2 and 3 of the Road Traffic Act 1988. Rule 150, on in-vehicle technology, is phrased differently: drivers MUST exercise proper control at all times, and should not be distracted by maps or screen-based information such as navigation or vehicle management systems. The binding imperative attaches to the control, not the screen."
+    },
+    {
+      "type": "para",
+      "text": "The enforceable hook for a driver who runs into the car ahead while three menus deep in the climate settings is therefore careless or dangerous driving, which must be observed and proved. The RAC’s reading is that a prosecution for driving without due care and attention remains available whenever an officer believes a driver was dangerously distracted by something inside the car. Which leaves Britain in an odd place. The interface that costs a driver 44.9 seconds is legal; the telephone in his pocket is not. Euro NCAP cannot alter that. It can only withhold a star, and it has decided to. The rev counter left for a reason. The heater dial did not, and it is coming back with five stars attached."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Euro NCAP announces 2026 protocol changes to tackle modern driving risks",
+      "publisher": "Euro NCAP",
+      "url": "https://www.euroncap.com/press-media/euro-ncap-announces-2026-protocol-changes-to-tackle-modern-driving-risks/",
+      "date": "2025-11-26",
+      "note": "Four-stage 2026 rating scheme and the new HMI assessment"
+    },
+    {
+      "title": "Cars will need buttons not just touchscreens to get a 5-star Euro NCAP safety rating",
+      "publisher": "European Transport Safety Council",
+      "url": "https://etsc.eu/cars-will-need-buttons-not-just-touchscreens-to-get-a-5-star-euro-ncap-safety-rating/",
+      "date": "2024-03-06",
+      "note": "The five named functions and the Matthew Avery quotation"
+    },
+    {
+      "title": "Interacting with Android Auto and Apple CarPlay when driving: The effect on driver performance. A simulator study (PPR948)",
+      "publisher": "Transport Research Laboratory for IAM RoadSmart",
+      "url": "https://www.trl.co.uk/uploads/trl/documents/ppr948-_iam-roadsmart---infotainment-sim-study.pdf",
+      "date": "2020-01-31",
+      "note": "Reaction times, stopping distances, eye gaze, sample and method"
+    },
+    {
+      "title": "Physical buttons outperform touchscreens in new cars, test finds",
+      "publisher": "Vi Bilägare (Sweden)",
+      "url": "https://www.vibilagare.se/english/physical-buttons-outperform-touchscreens-new-cars-test-finds",
+      "date": "2022-08-17",
+      "note": "Timed task test of eleven cars plus a 2005 Volvo V70"
+    },
+    {
+      "title": "Touchscreens in cars are moving in the wrong direction",
+      "publisher": "Vi Bilägare (Sweden)",
+      "url": "https://www.vibilagare.se/touchscreens-cars-are-moving-wrong-direction",
+      "date": "2026-07-09",
+      "note": "2026 rerun: average distance rose from 756 m to 813 m"
+    },
+    {
+      "title": "VW Brings Back Physical Buttons After Admitting Touchscreens Are A Disaster",
+      "publisher": "Carscoops, reporting Autocar",
+      "url": "https://www.carscoops.com/2025/03/vw-brings-back-physical-buttons-for-volume-heating-fans-and-hazard-lights/",
+      "date": "2025-03-06",
+      "note": "Verbatim Andreas Mindt quotations as given to Autocar"
+    },
+    {
+      "title": "Car owners are falling out of love with touchscreens and safety systems",
+      "publisher": "Auto Express",
+      "url": "https://www.autoexpress.co.uk/news/369764/car-owners-are-falling-out-love-touchscreens-and-safety-systems",
+      "date": "2026-06-09",
+      "note": "Driver Power infotainment satisfaction scores, 2024 to 2026"
+    },
+    {
+      "title": "The Highway Code: general rules, techniques and advice for all drivers and riders (103 to 158)",
+      "publisher": "GOV.UK, Department for Transport",
+      "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158",
+      "date": "2026",
+      "note": "Rules 149 and 150 on hand-held devices and in-vehicle screens"
+    },
+    {
+      "title": "Mobile phone driving laws — what is illegal?",
+      "publisher": "RAC",
+      "url": "https://www.rac.co.uk/drive/advice/legal/mobile-phone-laws/",
+      "date": "2026",
+      "note": "25 March 2022 change, penalties, and the due care offence"
+    },
+    {
+      "title": "Mazda MX-5 Prices & Specifications",
+      "publisher": "Mazda Motors UK",
+      "url": "https://media-assets.mazda.eu/raw/upload//mazdauk/globalassets/uk/pdfs/fy160/p4.5/mx-5/mazda-mx-5-price--spec-guide-feb26.pdf",
+      "date": "2026-02-16",
+      "note": "UK on-the-road prices and the Multimedia Commander description"
+    }
+  ],
+  "related": ["when-dashboards-went-digital-1984", "getting-a-little-lost", "sunday-car-every-day"]
+}

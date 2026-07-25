@@ -1,0 +1,192 @@
+{
+  "slug": "across-wales-one-tank-1971",
+  "section": "The archive",
+  "kicker": "The archive · October ’71",
+  "title": "Across Wales on One Tank",
+  "coverTitle": "Across Wales on One Tank",
+  "standfirst": "Petrol at 34.25p a gallon, a 70 mph limit through every Welsh high street, and a trunk road that was not yet one road. What a full-length cross-Wales drive actually cost in the year Britain decimalised.",
+  "coverBlurb": "The year Britain went decimal, a gallon cost 34.25p and the road from Cardiff to Llandudno carried eleven different numbers. The bill, reconstructed.",
+  "briefTitle": "What a cross-Wales drive cost in 1971, reckoned from the AA’s own price series",
+  "byline": "Eleanor Pyke",
+  "role": "Archive editor",
+  "dateline": "Rhayader",
+  "date": "2026-07-25",
+  "archiveLabel": "October ’71",
+  "readingMinutes": 6,
+  "category": "archive",
+  "heroCaption": "Rhayader’s junction with the A44 and the B4518, where the road north and the road to Birmingham’s water part company.",
+  "keyFacts": [
+    { "label": "Decimal Day", "value": "15 February 1971" },
+    { "label": "Average petrol price, 1971", "value": "34.25p a gallon (6s 10d)" },
+    { "label": "Cardiff to Llandudno", "value": "185.1 miles" },
+    { "label": "Morris Marina 1.3 tank", "value": "11.5 imperial gallons" },
+    { "label": "GB households with no car, 1971", "value": "48%" }
+  ],
+  "body": [
+    {
+      "type": "dropcapPara",
+      "text": "Rhayader is where a driver crossing Wales in 1971 found out whether the map or the tank was going to win. The AA Motoring Trust’s historical price series puts the average British pump price that year at 34.25 new pence a gallon. The entry immediately above it, for 1970, reads 80.00, because the series breaks in two at 1971 and everything above the break is counted in old pence, 240 to the pound."
+    },
+    {
+      "type": "para",
+      "text": "The break is Decimal Day. The Decimal Currency Act 1969 defines “the appointed day” as 15 February 1971, and the same Act turned 11, 12 and 13 February into non-business days so that the banks could convert their ledgers without customers in the room. At 2.4 old pence to the new penny, 34.25p a gallon was 82.2 old pence, which is six shillings and tenpence. The AA’s table carries a tax column alongside the price, and for 1971 it reads 65.69 per cent. Do that multiplication and the tax comes to 22.5p a gallon, which in the money most people still counted in was exactly four shillings and sixpence."
+    },
+    {
+      "type": "statRow",
+      "items": [
+        { "value": "34.25p", "label": "average price of a gallon of petrol in 1971, or 6s 10d in old money", "source": "AA Motoring Trust, 2005" },
+        { "value": "65.69%", "label": "of that pump price was tax, by the AA’s own reckoning", "source": "AA Motoring Trust, 2005" },
+        { "value": "48%", "label": "of British households had no car at all in 1971", "source": "Department for Transport, 2025" }
+      ]
+    },
+    { "type": "subhead", "text": "The Road That Was Not Yet The A470" },
+    {
+      "type": "para",
+      "text": "Cardiff to Llandudno is one number today, and 185.1 miles long. It was not one number then. The Roader’s Digest, the SABRE road archive, records that the original 1922–23 A470 ran only from Cardiff Docks to the A40 at Brecon, and that the designation was pushed north to Glan Conwy in 1972. Everything beyond Brecon carried something else. The archive lists eleven former numbers along the modern route, among them the A438, the A479, the A44, the A492, the A489, the A487 and the A496. A driver leaving Rhayader for the north that autumn turned onto the A44 and stayed with it as far as Llangurig, which is precisely what the A470 still does today, sharing tarmac with the older number and taking priority at the signs."
+    },
+    {
+      "type": "para",
+      "text": "The southern end was a building site. The archive’s list of opening dates gives the Whitchurch bypass in Cardiff on 6 October 1959 and then nothing at all until 3 December 1971, when the dual carriageway between Tongwynlais and Nantgarw opened, two months after the month we are looking at. Nantgarw to Upper Boat followed on 29 June 1973, Upper Boat to Abercynon on 18 December of the same year. Brecon was not bypassed until 28 August 1980, Dolgellau until 13 April 1981, Llanidloes until 25 February 1991. In October 1971 the road went through all of them, at whatever speed the high street would allow."
+    },
+    {
+      "type": "para",
+      "text": "Which was, legally, seventy. The 70 miles per hour Speed Limit (Wales) Order 1967 was made on 13 July 1967 by Cledwyn Hughes, then Secretary of State for Wales, and came into operation on 4 September. Its business was housekeeping: the temporary 70 mph maximum imposed on all Welsh roads other than motorways was due to expire at midnight at the end of Sunday 3 September 1967, and this Order continued it, in the drafting of the day, indefinitely. There was no separate, lower national limit for single carriageways to sit beneath it. The maximum on the unbypassed main street of every town between Cardiff and the coast was seventy miles an hour."
+    },
+    {
+      "type": "pullquote",
+      "text": "The maximum on the unbypassed main street of every town between Cardiff and the coast was seventy miles an hour."
+    },
+    { "type": "subhead", "text": "The Arithmetic Of One Tank" },
+    {
+      "type": "para",
+      "text": "Put a Morris Marina 1.3 on that road, a car new to British showrooms in 1971. The period technical data tables give it an 11.5 imperial gallon tank and a fuel consumption figure of 34 miles to the gallon. Those two numbers multiply to 391 miles of theoretical range, which is Cardiff to Llandudno with two hundred miles in hand, on paper. The 185.1 miles need 5.44 gallons. At 34.25p that is £1.86, or, in the coins still in most pockets that October, one pound seventeen shillings and threepence ha’penny. Filling the tank from empty cost £3.94, which is £3 18s 9d. The 34 mpg is a period-quoted figure rather than a measured test, and it should be read as an advertisement for arithmetic rather than for the Marina."
+    },
+    {
+      "type": "figure",
+      "chart": "bars",
+      "title": "Petrol, pence per gallon, 1971–1975",
+      "subtitle": "UK annual average pump price in new pence per imperial gallon",
+      "note": "The series more than doubles in four years. 1971 sits at the bottom of it.",
+      "source": "AA Motoring Trust, 2005",
+      "series": [
+        { "label": "1971", "value": 34.25, "display": "34.25p", "highlight": true },
+        { "label": "1972", "value": 35.25, "display": "35.25p" },
+        { "label": "1973", "value": 38.7, "display": "38.70p" },
+        { "label": "1974", "value": 49.6, "display": "49.60p" },
+        { "label": "1975", "value": 73.2, "display": "73.20p" }
+      ]
+    },
+    { "type": "subhead", "text": "What The Road Runs Past" },
+    {
+      "type": "para",
+      "text": "West of Rhayader the B4518 climbs into the Elan Valley, and the reason it is there is Birmingham. The Elan Valley Trust’s timeline dates the Birmingham Corporation Water Act to 1892, signed by Queen Victoria that July. Work on the dams began the following year and work on the aqueduct in 1896. King Edward VII and Queen Alexandra opened the dams on 21 July 1904, and the first continuous flow of water through the aqueduct followed a week later, on 28 July. Queen Elizabeth II opened the Claerwen dam on 23 October 1952, one of her first duties as monarch. A motorist pulling over for the view in 1971 was admiring English drinking water."
+    },
+    {
+      "type": "para",
+      "text": "Further north, the same logic produced something Wales has not forgiven. The Royal Commission on the Ancient and Historical Monuments of Wales records Llyn Celyn as built between 1960 and 1965, part of the Bala Lake Scheme in the River Dee catchment, to provide a constant supply of water for the City of Liverpool. Some 320 hectares went under 81 million cubic metres of water. The village of Capel Celyn and twelve farms were drowned. The Commission’s own record calls it a great controversy at the time which still lingers today, and sends the reader to the Cofiwch Dryweryn wall near Aberystwyth. Six years on, in 1971, it was recent news rather than history, and any account of driving through mid Wales that files the reservoirs under scenery is not describing the place."
+    },
+    { "type": "subhead", "text": "The Same Journey, Now" },
+    {
+      "type": "table",
+      "title": "A gallon, a tankful and a country crossed",
+      "source": "AA Motoring Trust; Department for Energy Security and Net Zero; Bank of England; Department for Transport, 1971–2026",
+      "columns": ["Measure", "1971", "2026"],
+      "rows": [
+        ["Average pump price, petrol", "34.25p a gallon (7.5p a litre)", "152.29p a litre"],
+        ["Tax within that price", "22.5p a gallon, or 4s 6d", "78.3p a litre (duty plus VAT)"],
+        ["Tax as a share of the pump price", "65.7%", "51.4%"],
+        ["Fuel for 185.1 miles at 34 mpg", "£1.86, or £1 17s 3½d", "£37.69"],
+        ["Households with no car, Great Britain", "48%", "22% (2024)"]
+      ]
+    },
+    {
+      "type": "para",
+      "text": "The Bank of England’s inflation calculator, whose index runs to 2024, puts £1 of 1971 money at £12.25. On that basis the 1971 gallon cost £4.19 in modern terms, or about 92p a litre. The Department for Energy Security and Net Zero’s weekly series put the UK average for unleaded at 152.29p a litre on 20 July 2026. Petrol is roughly 65 per cent dearer in real terms than it was in the year Britain went decimal, and the £1.86 that took a Marina from Cardiff to Llandudno is £22.84 in 2024 money against £37.69 at today’s pump."
+    },
+    {
+      "type": "para",
+      "text": "The duty is the surprise. Convert 1971’s 22.5p a gallon into pence per litre and it comes to 4.9p; put that through the same index and it is about 61p a litre in 2024 money. The duty rate on the same weekly series is 52.95p. Fuel duty is lower in real terms today than it was then, and tax’s share of the pump price has fallen from 65.69 per cent to roughly 51 per cent even with VAT stacked on top. What has risen is the price of the fuel itself."
+    },
+    {
+      "type": "note",
+      "text": "Assumptions, stated plainly. The 185.1-mile distance is the modern A470 as recorded by the SABRE road archive; the 1971 journey followed the same corridor but through the towns since bypassed, so the mileage then was not identical. The 34 mpg is a period technical-data figure for the Marina 1.3, not a measured road test, and a loaded car crossing the Cambrian Mountains on 1971 surfaces would very likely have done worse. The 1971 prices are UK annual averages from the AA Motoring Trust’s series rather than a Rhayader forecourt price. Old-money conversions are at 2.4 old pence to the new penny. The 2026 tax figure is the 52.95p duty plus VAT at 20 per cent of the pump price. Real-terms sums use the Bank of England inflation calculator, whose index ends in 2024, so 1971 money is expressed in 2024 terms while the pump price is that of 20 July 2026; the two-year gap flatters 1971 slightly."
+    },
+    {
+      "type": "para",
+      "text": "The other figure worth carrying out of 1971 is the Department for Transport’s. Forty-eight per cent of British households had no car at all that year, against 22 per cent in 2024, so the tank arithmetic was academic for half the country. What the Marina’s owner had, and his neighbours did not, was the ability to leave Cardiff after breakfast and see the sea at Llandudno before dark, for one pound, seventeen shillings and threepence ha’penny, on a road that would not become one road until the following year."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Petrol Prices 1896 to Present (prices in gallons)",
+      "publisher": "The AA Motoring Trust",
+      "url": "https://www.citroenhyonline.co.uk/resources/AA%20Petrol_Prices_1896_2012_gallons.pdf",
+      "date": "2005",
+      "note": "1971 average price per gallon and its tax content"
+    },
+    {
+      "title": "Weekly road fuel prices",
+      "publisher": "Department for Energy Security and Net Zero",
+      "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
+      "date": "2026-07-21",
+      "note": "Pump price and duty rate for the week to 20 July 2026"
+    },
+    {
+      "title": "Inflation calculator",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/inflation/inflation-calculator",
+      "date": "2026",
+      "note": "Index used for all 1971 to 2024 real-terms conversions"
+    },
+    {
+      "title": "Decimal Currency Act 1969",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/ukpga/1969/19",
+      "date": "1969",
+      "note": "Defines the appointed day as 15 February 1971"
+    },
+    {
+      "title": "The 70 miles per hour Speed Limit (Wales) Order 1967",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/uksi/1967/1038/made",
+      "date": "1967-07-13",
+      "note": "Continued the 70 mph limit on non-motorway roads in Wales"
+    },
+    {
+      "title": "National Travel Survey 2024: household car availability and trends in car trips",
+      "publisher": "Department for Transport",
+      "url": "https://www.gov.uk/government/statistics/national-travel-survey-2024/nts-2024-household-car-availability-and-trends-in-car-trips",
+      "date": "2025-08-27",
+      "note": "48% of households had no car in 1971, on Census data"
+    },
+    {
+      "title": "A470",
+      "publisher": "Roader’s Digest: The SABRE Wiki",
+      "url": "https://www.sabre-roads.org.uk/wiki/index.php?title=A470",
+      "date": "2026",
+      "note": "Route length, former numbers and section opening dates"
+    },
+    {
+      "title": "Llyn Celyn, Tryweryn Valley",
+      "publisher": "Royal Commission on the Ancient and Historical Monuments of Wales (Coflein)",
+      "url": "https://coflein.gov.uk/en/site/632",
+      "date": "2011-02",
+      "note": "Capel Celyn, the Bala Lake Scheme and Liverpool"
+    },
+    {
+      "title": "Elan Valley history timeline",
+      "publisher": "Elan Valley Trust",
+      "url": "https://elanvalley.org.uk/heritage/history/timeline/",
+      "date": "2026",
+      "note": "Birmingham Corporation Water Act and the 1904 opening"
+    },
+    {
+      "title": "Morris Marina technical details and specification (1971–1980)",
+      "publisher": "Motor-Car.net",
+      "url": "https://motor-car.net/morris/item/12286-marina-1971-80",
+      "date": "2026",
+      "note": "Period data tables: tank capacity and fuel consumption"
+    }
+  ],
+  "related": ["small-car-revolution-1963", "sunday-car-every-day", "getting-a-little-lost"]
+}

@@ -1,0 +1,228 @@
+{
+  "slug": "sunday-car-every-day",
+  "section": "The grand tour",
+  "kicker": "The grand tour · Cover story",
+  "title": "A Sunday Car for Every Day of the Week",
+  "coverTitle": "A Sunday Car for Every Day of the Week",
+  "standfirst": "Britain registered 2,020,520 new cars last year and 13,618 of them were sports cars. SMMT’s own segment tables show the affordable driver’s car has not been replaced. It has been withdrawn, and the pleasure has moved to the used forecourt.",
+  "coverBlurb": "Superminis down 42.7% in a decade, sports cars down 72.3%, SUVs up 117.5%. What Britain lost when the cheap driver’s car was discontinued rather than replaced.",
+  "briefTitle": "The affordable driver’s car has left Britain’s new-car showrooms for the used forecourt",
+  "byline": "Arthur Vale",
+  "role": "Motoring correspondent",
+  "dateline": "London",
+  "date": "2026-07-25",
+  "readingMinutes": 8,
+  "category": "machines",
+  "heroCaption": "The specialist sports segment took 13,618 of Britain’s 2,020,520 new car registrations in 2025, or one car in 148.",
+  "keyFacts": [
+    { "label": "Specialist sports registrations, 2025", "value": "13,618 (0.7% of the market)" },
+    { "label": "Change on 2015", "value": "Down 72.3%" },
+    { "label": "Dual purpose share, 2025", "value": "38.2% of registrations" },
+    { "label": "Average age of a UK car", "value": "10 years, end of 2025" },
+    { "label": "Cheapest new Mazda MX-5", "value": "£28,605" }
+  ],
+  "body": [
+    {
+      "type": "dropcapPara",
+      "text": "Britain registered 2,020,520 new cars in 2025, and 13,618 of them were sports cars. That is one car in 148. Ten years earlier, in a larger market of 2,633,503, the same SMMT segment took 49,118 registrations, or one in 54. The best-selling sports car in the country last year was the Porsche 911, on 3,223 units. Third, behind the Porsche Taycan, was the Mazda MX-5, on 1,500 cars. A single model of Kia SUV, the Sportage, outsold the entire specialist sports segment three and a half times over."
+    },
+    {
+      "type": "para",
+      "text": "This is not an argument about performance. Fast cars are still made and still sold here, and some of them are extraordinary. The argument concerns the other end of the market: the cheap, light, modest-looking car that made an ordinary Tuesday worth driving, sold in volume to people who would never have described themselves as enthusiasts. That car has not been improved upon. It has been withdrawn. The pleasure it provided is still available in Britain, but it has moved address. It now lives on the used forecourt and in the order books of a handful of specialists, and it costs a good deal more to reach than it used to."
+    },
+    { "type": "subhead", "text": "What Britain Buys Now" },
+    {
+      "type": "para",
+      "text": "The clearest account of the shift is the industry’s own. SMMT’s Motor Industry Facts 2026, published in February, sets 2015 against 2025 segment by segment. Dual purpose, the trade’s term for SUVs and crossovers, went from 355,118 registrations to 772,404, a rise of 117.5%. Superminis fell 42.7%, from 926,241 to 530,579. Lower medium cars, the Golf and Astra class, fell 35.2%. The mini segment, which is to say the smallest cars sold in Britain, fell 63.4% to 25,717. Specialist sports fell 72.3%. On SMMT’s own volumes and market totals, SUVs and crossovers took 38.2% of the 2025 market against 13.5% in 2015."
+    },
+    {
+      "type": "figure",
+      "chart": "bars",
+      "title": "UK new car registrations by segment, 2025",
+      "subtitle": "The enthusiast’s segment is now a rounding error in a two-million-car market",
+      "note": "Executive (25,367) and luxury saloon (4,318) omitted.",
+      "source": "SMMT Motor Industry Facts 2026",
+      "series": [
+        { "label": "Dual purpose", "value": 772404, "display": "772,404" },
+        { "label": "Supermini", "value": 530579, "display": "530,579" },
+        { "label": "Lower medium", "value": 463504, "display": "463,504" },
+        { "label": "Upper medium", "value": 110148, "display": "110,148" },
+        { "label": "Multi purpose", "value": 74865, "display": "74,865" },
+        { "label": "Mini", "value": 25717, "display": "25,717" },
+        { "label": "Specialist sports", "value": 13618, "display": "13,618", "highlight": true }
+      ]
+    },
+    {
+      "type": "para",
+      "text": "Size has followed the mix. Analysis of Dataforce registration data by Transport and Environment, published through its Clean Cities campaign in February 2025, put the SUV share of new UK car sales at 62.41% in 2024, up from 47.16% in 2020. That campaign counts models SMMT files elsewhere, which is why its share runs higher than the dual purpose figure; both are measuring the same direction of travel. Clean Cities also points out that the minimum width for a standard urban parking bay in Britain is 1.8 metres, and that some 4.6 million cars sold here since 2021 are larger than a typical space. Autocar, reviewing its own road test records in 2024, found the mean kerb weight of the new cars it tested had risen from 1,553 kg in 2016 to 1,947 kg in 2023."
+    },
+    {
+      "type": "statRow",
+      "items": [
+        { "value": "38.2%", "label": "of new cars registered in Britain in 2025 were SUVs or crossovers", "source": "SMMT, 2026" },
+        { "value": "10 years", "label": "average age of a licensed car in the UK at the end of 2025", "source": "Department for Transport, 2026" },
+        { "value": "£1,813", "label": "average comprehensive premium for a driver aged 17 to 20", "source": "Confused.com, 2026" }
+      ]
+    },
+    {
+      "type": "para",
+      "text": "Why this happened is easier to observe than to prove, but two facts sit side by side in the same SMMT publication. Average new car CO2 in Britain fell 10.1% in 2025, to 91.8 g/km, which is a real achievement and not a small one. And the first-year tax on a fast petrol engine is now heavy enough to appear as a line item in a brochure: Toyota GB’s GR Yaris price list, effective 2 March 2026, itemises £3,300 of vehicle excise duty on a 197 g/km hatchback before delivery and number plates. A manufacturer working to a fleet-average emissions figure has little reason to keep a small, cheap, thirsty enthusiast’s car in production, and every reason to sell a heavier one with a plug on the side."
+    },
+    { "type": "subhead", "text": "Discontinued, Not Replaced" },
+    {
+      "type": "para",
+      "text": "The withdrawals are a matter of record. Ford confirmed in October 2022, as Motoring Research reported at the time, that Fiesta production would finish in July 2023, closing a run that began in 1976. The Focus followed on 14 November 2025, when the last car left the Saarlouis plant, according to FleetPoint, ending nearly three decades of production and car assembly at the site. Hyundai stopped supplying the combustion i20 N and i30 N to Europe in 2024, a position Carscoops confirmed again in May of this year, with hybrid successors promised rather than delivered. In each case the replacement, where there is one at all, sits higher off the road."
+    },
+    {
+      "type": "para",
+      "text": "The consequence shows in the segment tables. SMMT’s five best-selling superminis of 2025 were the Ford Puma, the Vauxhall Corsa, the Nissan Juke, the Mini Cooper and the Peugeot 2008. Three of those five are crossovers. The Puma was also Britain’s best-selling car outright, on 55,488 registrations, which means the country’s most popular new car sits in a segment named after a body style it does not have. The Fiesta does not appear at all."
+    },
+    {
+      "type": "table",
+      "title": "A decade of British buying, by segment",
+      "source": "SMMT Motor Industry Facts 2026",
+      "columns": ["Segment", "2015", "2025", "Change"],
+      "rows": [
+        ["Dual purpose", "355,118", "772,404", "Up 117.5%"],
+        ["Supermini", "926,241", "530,579", "Down 42.7%"],
+        ["Lower medium", "715,604", "463,504", "Down 35.2%"],
+        ["Upper medium", "249,347", "110,148", "Down 55.8%"],
+        ["Mini", "70,263", "25,717", "Down 63.4%"],
+        ["Specialist sports", "49,118", "13,618", "Down 72.3%"]
+      ]
+    },
+    {
+      "type": "pullquote",
+      "text": "The cheap driver’s car was not replaced by something better. It was replaced by something taller, heavier and dearer to tax."
+    },
+    { "type": "subhead", "text": "The Cost Of Still Caring" },
+    {
+      "type": "para",
+      "text": "What survives is good, and dear. Caterham lists the Seven 170 at £29,490, for 440 kg, 84 bhp and, on the company’s own figures, more than 170 bhp per tonne. Mazda’s MX-5 starts at £28,605. The Toyota GR Yaris, the most complete small performance car currently on sale here, is £46,045 on the road. Alpine’s petrol A110, which evo priced at £55,160 in March and described as the last of its kind before an electric successor, weighs 1,103 kg. Four cars, four different answers to the same question, and not one of them within reach of a first-time buyer."
+    },
+    {
+      "type": "table",
+      "title": "What is left, and what it costs",
+      "source": "Caterham Cars, Carwow, Toyota GB and evo, 2026",
+      "columns": ["Car", "UK price from", "Detail"],
+      "rows": [
+        ["Mazda MX-5 1.5 Prime-Line", "£28,605", "132 hp, six-speed manual"],
+        ["Caterham Seven 170", "£29,490", "440 kg, 84 bhp"],
+        ["Toyota GR Yaris", "£46,045", "276 bhp, £3,300 first-year VED"],
+        ["Alpine A110", "£55,160", "1,103 kg, petrol run ending"]
+      ]
+    },
+    {
+      "type": "para",
+      "text": "Set against what people earn, those are not modest sums. ONS figures for April 2025 put median gross annual pay for a full-time employee in the UK at £39,039. A GR Yaris therefore costs rather more than a year of the median full-time wage before tax, and the cheapest new MX-5 costs roughly nine months of it. Neither is exotic machinery. Both are small petrol cars with manual gearboxes, of the sort that once occupied the middle of a dealer’s price list rather than the top of it."
+    },
+    {
+      "type": "para",
+      "text": "The barrier at the other end of a driving life is cover. Confused.com’s price index, built from more than six million quotes and published quarterly, put the average comprehensive premium for a driver aged 17 to 20 at £1,813 in May 2026. That is down 11% on the £2,045 of a year earlier, which is genuine relief after a punishing few years, and it is still two and a half times the £719 average across all ages. A cheap first car and a cheap first year of insurance used to arrive together. Britain has been losing both at once."
+    },
+    { "type": "subhead", "text": "Where The Pleasure Went" },
+    {
+      "type": "para",
+      "text": "It went used. SMMT counted 7,807,872 used car transactions in 2025, up 2.2% and a third consecutive year of growth, with superminis taking 32.1% of them. Auto Trader’s Retail Price Index for April 2026 put the average used retail price at £17,397, flat year on year, but the fastest-appreciating stock was the oldest: cars aged ten to fifteen years were up 8.4% over twelve months. Petrol cars averaged £14,988 against £23,555 for electric. The second-hand market has quietly worked out what the new one stopped selling."
+    },
+    {
+      "type": "para",
+      "text": "The national fleet tells the same story from the other side. The Department for Transport reported in April 2026 that the average age of a licensed car in the UK reached ten years at the end of 2025, 14% higher than at the end of 2020, across 34.5 million cars. SMMT’s Motorparc breakdown has 31.7% of cars on British roads at more than twelve years old, and superminis as the largest slice of the fleet by a wide margin: 11.9 million against 6.2 million dual purpose. A 2023 Sustrans report, citing RAC Foundation figures, identified the most commonly licensed car in the country as the Ford Fiesta, at 1.29 million in 2021. Britain still owns small cars. It has simply stopped buying them new."
+    },
+    {
+      "type": "quote",
+      "text": "I believe we will look back with disbelief at how we allowed larger and larger vehicles to take hold. SUVs require more land to park them on, more materials to produce them with, more road space to drive them along and more fuel to travel the equivalent distance by smaller vehicles.",
+      "speaker": "Jillian Anable, Professor of Transport and Energy, University of Leeds",
+      "sourceIndex": 5
+    },
+    {
+      "type": "para",
+      "text": "There is a defence, and it deserves stating plainly. A heavier car protects its occupants better in a collision with a lighter one, which is physics rather than marketing. Electrified drivetrains are heavy because batteries are heavy, and they are cleaner in use, as that 10.1% fall in average new car CO2 demonstrates. The trade will add, correctly, that it builds what sells, and that a supermini earns a manufacturer very little per car while a crossover on the same platform earns rather more. None of that is in dispute here. What is in dispute is the suggestion that nothing has been lost along the way."
+    },
+    {
+      "type": "para",
+      "text": "Because what is left of the ordinary trade in driving pleasure is now small and self-selecting. Three Porsches, the 911, the Taycan and the 718, accounted for 47.3% of Britain’s entire specialist sports segment in 2025. Caterham sells a car largely to people who already know they want one. Alpine’s petrol A110 is finishing. Hyundai’s N division has gone shopping for hybrids. A Porsche is not an answer to the question of what a twenty-five-year-old on the median wage ought to buy, and at present there is no answer to that question in a British showroom."
+    },
+    {
+      "type": "note",
+      "text": "Segment shares quoted here are calculated from SMMT’s published segment volumes and its annual market totals for 2015 and 2025; SMMT publishes the volumes and the percentage changes, not the shares. Clean Cities and SMMT define an SUV differently, which is why their market shares differ. Autocar’s kerb weight figures describe the cars it road tested, not the whole market."
+    },
+    {
+      "type": "para",
+      "text": "The judgement is this. A market that sells 772,404 crossovers and 13,618 sports cars has not discovered that Britain dislikes driving. It has discovered that tax, regulation and margin all point the same way, and that a tall car is easier to sell at a profit than a light one. The cars themselves are perfectly competent, and in most measurable respects better than what they replaced. The loss is subtler and harder to argue in a boardroom: pleasure has become a purchase decision rather than a by-product, something bought deliberately at £29,490 or hunted down at twelve years old on a wet forecourt in February. For most of the past fifty years a Briton on an ordinary wage could stumble into an entertaining car by accident. That is over, and nobody was asked."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SMMT Motor Industry Facts 2026",
+      "publisher": "Society of Motor Manufacturers and Traders",
+      "url": "https://smmtweb.lon1.cdn.digitaloceanspaces.com/wp-content/uploads/2026/02/SMMT-FACTS-2026-FINAL.pdf",
+      "date": "2026-02",
+      "note": "Segment volumes 2015 v 2025, parc by segment, average new car CO2"
+    },
+    {
+      "title": "UK new car market breaches two million as almost one in four buyers go electric",
+      "publisher": "Society of Motor Manufacturers and Traders",
+      "url": "https://www.smmt.co.uk/uk-new-car-market-breaches-two-million-as-almost-one-in-four-buyers-go-electric/",
+      "date": "2026-01",
+      "note": "2025 market total of 2,020,520 and top-ten best sellers"
+    },
+    {
+      "title": "Vehicle licensing statistics, United Kingdom: 2025",
+      "publisher": "Department for Transport",
+      "url": "https://www.gov.uk/government/statistics/vehicle-licensing-statistics-2025/vehicle-licensing-statistics-united-kingdom-2025",
+      "date": "2026-04-29",
+      "note": "34.5 million licensed cars; average age of a car reaches ten years"
+    },
+    {
+      "title": "Autotrader Retail Price Index, April 2026",
+      "publisher": "Auto Trader Group plc",
+      "url": "https://plc.autotrader.co.uk/news-views/press-releases/autotrader-retail-price-index-april-2026/",
+      "date": "2026-05-08",
+      "note": "Average used retail price and growth in ten- to fifteen-year-old stock"
+    },
+    {
+      "title": "Car insurance price index",
+      "publisher": "Confused.com",
+      "url": "https://www.confused.com/car-insurance/price-index",
+      "date": "2026",
+      "note": "Average premiums by age band, May 2026 data"
+    },
+    {
+      "title": "Rise of ‘Carspreading’: UK car owners say supersized SUVs “not necessary in towns and cities”",
+      "publisher": "Clean Cities Campaign",
+      "url": "https://cleancitiescampaign.org/rise-of-carspreading-uk/",
+      "date": "2025-02-11",
+      "note": "SUV share of UK sales 2020–2024; Jillian Anable quotation"
+    },
+    {
+      "title": "1 million cars sold every year too big to park",
+      "publisher": "Clean Cities Campaign",
+      "url": "https://cleancitiescampaign.org/1-million-cars-sold-every-year-too-big-to-park/",
+      "date": "2025-04-04",
+      "note": "4.6 million oversized cars since 2021; 1.8 m minimum bay width"
+    },
+    {
+      "title": "Toyota GR Yaris price list, effective 2 March 2026",
+      "publisher": "Toyota GB",
+      "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/GR-Yaris-Prices-2-March-2026.pdf",
+      "date": "2026-03-02",
+      "note": "£46,045 on the road, 197 g/km, £3,300 first-year VED"
+    },
+    {
+      "title": "Seven 170",
+      "publisher": "Caterham Cars",
+      "url": "https://caterhamcars.com/en/models/the-range/seven-170",
+      "date": "2026",
+      "note": "£29,490, 440 kg, 84 bhp, over 170 bhp per tonne"
+    },
+    {
+      "title": "Alpine A110 review",
+      "publisher": "evo",
+      "url": "https://www.evo.co.uk/alpine/a110",
+      "date": "2026-03-19",
+      "note": "£55,160 UK price, 1,103 kg, electric successor to follow"
+    }
+  ],
+  "related": ["small-engine-long-shadow", "small-car-revolution-1963", "where-the-needle-lives"]
+}

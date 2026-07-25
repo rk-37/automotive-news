@@ -36,17 +36,6 @@ filterButtons.forEach((button) => {
   });
 });
 
-const dialog = document.querySelector(".story-dialog");
-const openStoryButton = document.querySelector("[data-open-story]");
-const closeStoryButton = document.querySelector("[data-close-story]");
-
-openStoryButton?.addEventListener("click", () => dialog?.showModal());
-closeStoryButton?.addEventListener("click", () => dialog?.close());
-
-dialog?.addEventListener("click", (event) => {
-  if (event.target === dialog) dialog.close();
-});
-
 document.querySelector(".print-button")?.addEventListener("click", () => window.print());
 
 document.querySelector(".newsletter-form")?.addEventListener("submit", (event) => {
@@ -60,8 +49,12 @@ document.querySelector(".newsletter-form")?.addEventListener("submit", (event) =
   input.value = "";
 });
 
+document.querySelectorAll(".proprietor").forEach((card, index) => {
+  card.style.setProperty("--reveal-delay", `${index * 110}ms`);
+});
+
 const revealTargets = document.querySelectorAll(
-  ".section-heading, .story-card, .workshop-section, .profile-card, .archive, .newsletter",
+  ".section-heading, .story-card, .workshop-section, .profile-card, .archive, .newsletter, .proprietor",
 );
 
 const observer = new IntersectionObserver(

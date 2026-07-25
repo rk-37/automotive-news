@@ -1,0 +1,215 @@
+{
+  "slug": "small-engine-long-shadow",
+  "section": "Machines",
+  "kicker": "Machines · First look",
+  "title": "Small Engine, Long Shadow",
+  "coverTitle": "Small Engine, Long Shadow",
+  "standfirst": "Four British firms still treat kerb weight as an engineering programme rather than a marketing line. Their combined payroll is smaller than a single mainstream shift, and their argument is the one the industry dropped.",
+  "coverBlurb": "Caterham, Morgan, Ariel and what is left of Lotus: Britain’s featherweight specialists, and the physics the mainstream industry stopped doing.",
+  "briefTitle": "Britain’s featherweight car makers and the performance idea the industry abandoned",
+  "byline": "Iris Calloway",
+  "role": "Machines editor",
+  "dateline": "Malvern",
+  "date": "2026-07-25",
+  "readingMinutes": 5,
+  "category": "machines",
+  "heroCaption": "A Caterham Seven 170 weighs 440 kg — one sixth of a Lotus Eletre R — and reaches 60 mph in 6.9 seconds on 84 bhp.",
+  "keyFacts": [
+    { "label": "Caterham’s lightest Seven", "value": "440 kg" },
+    { "label": "Its engine", "value": "660cc Suzuki turbo triple, 84 bhp" },
+    { "label": "Price from", "value": "£29,490" },
+    { "label": "Ariel’s payroll", "value": "30 people, up to 100 cars a year" },
+    { "label": "ZEV exemption threshold", "value": "Under 1,000 cars a year" }
+  ],
+  "body": [
+    {
+      "type": "dropcapPara",
+      "text": "Four hundred and forty kilograms is the published kerb weight of the Caterham Seven 170, the lightest car the company has built. Its engine is a 660cc turbocharged three-cylinder from Suzuki, rated by Caterham at 84 bhp and 116 Nm. It reaches 60 mph in 6.9 seconds and the price starts at £29,490. Every figure in that sentence is ordinary except the first, and the first is the one that does the work."
+    },
+    {
+      "type": "para",
+      "text": "Mass is the tax levied on every other decision in a car. Reduce it and the brakes can be smaller, the tyres narrower, the springs softer, the engine less powerful and the fuel bill lower, all at once and without a single clever component. It is the cheapest performance available to an engineer, and the volume industry has spent thirty years walking away from it. Four British companies have not. They sit in Kent, Worcestershire, Somerset and Norfolk, and their scale is better understood from the payroll than from the horsepower."
+    },
+    {
+      "type": "figure",
+      "chart": "bars",
+      "title": "What these cars actually weigh",
+      "subtitle": "Published kerb weights, in kilogrammes",
+      "note": "Morgan quotes the Super 3 as a dry weight; the rest are kerb weights. The 1,947 kg figure is the mean for cars Autocar road-tested in 2023, not the whole UK market.",
+      "source": "Caterham, Morgan, Hagerty UK, Motoring Research, Autocar and evo, 2023–2026",
+      "series": [
+        { "label": "Caterham Seven 170", "value": 440, "display": "440 kg", "highlight": true },
+        { "label": "Ariel Atom", "value": 600, "display": "600 kg" },
+        { "label": "Morgan Super 3 (dry)", "value": 635, "display": "635 kg" },
+        { "label": "Morgan Supersport", "value": 1170, "display": "1,170 kg" },
+        { "label": "Mean new car, Autocar road tests 2023", "value": 1947, "display": "1,947 kg" },
+        { "label": "Lotus Eletre R", "value": 2640, "display": "2,640 kg" }
+      ]
+    },
+    { "type": "subhead", "text": "The Kei Car From Kent" },
+    {
+      "type": "para",
+      "text": "The Seven 170 is named for its power-to-weight ratio, which Caterham puts at more than 170 bhp per tonne. Its Suzuki engine was drawn for the Japanese kei class, where displacement is capped at 660cc, so it arrives in Kent already small. Nothing else about the car is unusual by Caterham standards. The arithmetic is what changes: a car this light does not need a big engine to be quick, and a small engine does not need a big car to carry it."
+    },
+    {
+      "type": "para",
+      "text": "The factory is the more interesting story, and it did not go where the rumours said. When evo visited in March 2025 it found Caterham settled into a new Dartford building of 54,000 sq ft with a further 30,000 sq ft of mezzanine, a £3.5 million conversion, and 33 individual production bays run on a one man, one car basis rather than a moving line. Output was then around 500 cars a year against a target of as many as 750. Project V, the electric coupé Caterham has been promising, was not part of that plan: development had gone to Tokyo R&D in Japan, Yamaha had been named as the e-axle supplier, and VT Holdings, Caterham’s owner, was still seeking the funding to build it in a plant of its own."
+    },
+    { "type": "subhead", "text": "Malvern, Without Interruption" },
+    {
+      "type": "para",
+      "text": "Morgan was founded in 1909 and still builds cars at Malvern in Worcestershire. Its cheapest model is also its lightest. The Super 3 is a three-wheeler with a dry weight of 635 kg and a 1.5-litre naturally aspirated three-cylinder Ford engine making 118 bhp, which is enough for 0–62 mph in 7.0 seconds; it costs £39,995. At the top of the range the Supersport uses a turbocharged 3.0-litre BMW straight-six and weighs 1,170 kg, light for that performance and heavy for a Morgan. It starts at £102,000 and the company plans to hand-build about 180 a year."
+    },
+    {
+      "type": "para",
+      "text": "None of which is a licence to print money. Accounts reported by City AM in October 2024 showed Morgan’s turnover rising from £41.7 million to £48.9 million across 2023 while the pre-tax loss widened from £15.5 million to £25.5 million. UK turnover fell to £16.2 million over the same year; European turnover rose to £24.8 million. Morgan has been majority-owned by the private equity firm Investindustrial since 2019."
+    },
+    {
+      "type": "quote",
+      "text": "We aren’t trying to make a direct rival for the 911. But we do want to offer a credible alternative.",
+      "speaker": "Jonathan Wells, chief designer, Morgan Motor Company",
+      "sourceIndex": 3
+    },
+    { "type": "subhead", "text": "Thirty People In Somerset" },
+    {
+      "type": "para",
+      "text": "Ariel Motor Company is the smallest of the four and the most instructive. Hagerty UK went to Crewkerne in March 2023 and found 30 employees aiming at 100 cars and roughly 30 motorcycles a year. Each car takes between 140 and 160 hours, is assembled in a bay by one person, and is signed by whoever built it. Hagerty put the Atom’s weight at 600 kg. There is no line to balance, no shift pattern to disrupt and no volume target to miss."
+    },
+    {
+      "type": "quote",
+      "text": "A lot of people are obsessed with growth. We have not grown in 10 years.",
+      "speaker": "Henry Siebert-Saunders, managing director, Ariel Motor Company",
+      "sourceIndex": 5
+    },
+    {
+      "type": "statRow",
+      "items": [
+        { "value": "30", "label": "people employed by Ariel Motor Company at Crewkerne", "source": "Hagerty UK, 2023" },
+        { "value": "~500", "label": "cars a year Caterham was building at Dartford", "source": "evo, 2025" },
+        { "value": "1,000", "label": "cars a year below which a UK maker escapes the 2030–2035 ZEV rules", "source": "Magneto, 2025" }
+      ]
+    },
+    {
+      "type": "pullquote",
+      "text": "Four hundred and forty kilograms is not a specification. It is an argument about what a car is for."
+    },
+    { "type": "subhead", "text": "What Hethel Is Now" },
+    {
+      "type": "para",
+      "text": "Lotus is the cautionary case, because it is the British company that made lightness famous and the one that has travelled furthest from it. Hethel still builds the Emira, the last combustion Lotus. The showroom also holds the Eletre, an electric SUV with a 112 kWh battery: evo’s test published in January 2025 recorded 2,640 kg for the 905 bhp Eletre R, with the range priced from £89,500 to £166,595. Six Caterham Seven 170s weigh the same as one of them."
+    },
+    {
+      "type": "para",
+      "text": "Then the arithmetic arrived. PistonHeads reported on 29 August 2025 that Lotus had confirmed a further 550 redundancies, most of them at Hethel, taking a site that claimed around 1,300 workers to fewer than 1,000. The company pointed to rapid changes in global policy, tariffs among them. The factory itself survived, which is not the same as thriving."
+    },
+    {
+      "type": "quote",
+      "text": "While any job losses are concerning, it is important to recognise the worst-case scenarios, fairly recently on the table, have been avoided: that being the complete closure of the factory.",
+      "speaker": "Ben Goldsborough, MP for South Norfolk",
+      "sourceIndex": 7
+    },
+    { "type": "subhead", "text": "Everything Else Got Heavier" },
+    {
+      "type": "table",
+      "title": "Mean kerb weight of cars road-tested by Autocar",
+      "source": "Autocar road-test data, reported by ATF Professional, 2024",
+      "columns": ["Sample", "Mean kerb weight"],
+      "rows": [
+        ["All cars tested, 2016", "1,553 kg"],
+        ["All cars tested, 2023", "1,947 kg"],
+        ["Battery-electric cars tested, 2023", "1,991 kg"],
+        ["All cars tested, first quarter 2024", "2,087 kg"]
+      ]
+    },
+    {
+      "type": "para",
+      "text": "That table carries a caveat and deserves it. The analysis, published in August 2024, covers the cars Autocar chose to road-test rather than every car registered in Britain, and test fleets skew towards the large and the expensive. The direction is not in dispute. Nearly 400 kg went on in seven years, battery-electric cars tested in 2023 averaged 1,991 kg, and the only vehicle under 1,000 kg that Autocar tested that year was the Citroën Ami, which is legally a quadricycle rather than a car."
+    },
+    { "type": "subhead", "text": "Small Is Now A Legal Category" },
+    {
+      "type": "para",
+      "text": "Regulation has quietly turned in the specialists’ favour. Under the revisions to the zero emission vehicle mandate announced in April 2025, manufacturers registering fewer than 1,000 cars a year are exempt from the 2030–2035 requirements outright, while those registering between 1,000 and 2,499 will negotiate individual CO2 reduction targets instead of meeting the general one. Magneto listed Morgan, Caterham, Ariel, Aston Martin, McLaren and Lotus among the beneficiaries. Note what is being rewarded: the exemption is for being small, not for being light. A 440 kg petrol car and a 2,000 kg one are treated identically provided few enough leave the gate."
+    },
+    {
+      "type": "para",
+      "text": "Which is the frustration buried in all of this. The specialists’ case is not nostalgia and it is not about lap times. A car that weighs 440 kg needs less battery, less brake, less tyre and less road than one weighing 2,640 kg to do the same job, and every gram it never carries is a gram nobody had to mine, ship or eventually recycle. The physics is sitting in plain view in Kent, Worcestershire, Somerset and Norfolk. Thirty people in Crewkerne are still doing the sums by hand, one car at a time, and signing their work when they finish."
+    },
+    {
+      "type": "note",
+      "text": "Weights are as published by each manufacturer or by the magazine that tested the car, and are not directly comparable: Morgan quotes the Super 3 dry, the others are kerb weights, and manufacturers differ on whether fluids and a driver are included. Prices are UK list, mid-2026."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Explore Seven 170",
+      "publisher": "Caterham Cars",
+      "url": "https://caterhamcars.com/en/models/the-range/seven-170",
+      "date": "2026",
+      "note": "440 kg kerb weight, 660cc Suzuki turbo, 84 bhp, £29,490"
+    },
+    {
+      "title": "New Caterham factory: Inside where Britain’s favourite track car is built",
+      "publisher": "evo",
+      "url": "https://www.evo.co.uk/caterham/207709/new-caterham-factory-inside-where-britains-favourite-track-car-is-built",
+      "date": "2025-03-19",
+      "note": "Dartford site, ~500 cars a year, 750 target, Project V status"
+    },
+    {
+      "title": "Super 3",
+      "publisher": "Morgan Motor Company",
+      "url": "https://morgan-motor.com/models/super-3/",
+      "date": "2026",
+      "note": "635 kg dry, 1.5-litre Ford triple, 118 bhp, £39,995"
+    },
+    {
+      "title": "Morgan Supersport 2025 review",
+      "publisher": "Motoring Research",
+      "url": "https://www.motoringresearch.com/car-reviews/morgan-supersport-2025/",
+      "date": "2025",
+      "note": "1,170 kg, BMW straight-six, £102,000, ~180 a year, Wells quote"
+    },
+    {
+      "title": "Morgan Motor Company: Sports car maker sinks further into the red",
+      "publisher": "City AM",
+      "url": "https://www.cityam.com/morgan-motor-company-sports-car-maker-sinks-further-into-the-red/",
+      "date": "2024-10-18",
+      "note": "2023 turnover £48.9m, pre-tax loss £25.5m, Investindustrial"
+    },
+    {
+      "title": "Ariel Motor Company’s secret to building fast cars? Slow going",
+      "publisher": "Hagerty UK",
+      "url": "https://www.hagerty.co.uk/articles/interviews/ariel-motor-companys-secret-to-building-fast-cars-slow-going/",
+      "date": "2023-03-30",
+      "note": "30 employees, 100 cars a year, 140–160 hours, Atom 600 kg"
+    },
+    {
+      "title": "Lotus Eletre 2025 review",
+      "publisher": "evo",
+      "url": "https://www.evo.co.uk/lotus/eletre",
+      "date": "2025-01-08",
+      "note": "Eletre R kerb weight 2,640 kg, prices £89,500–£166,595"
+    },
+    {
+      "title": "Lotus confirms additional job losses at Hethel",
+      "publisher": "PistonHeads",
+      "url": "https://www.pistonheads.com/news/ph-britishcars/lotus-confirms-additional-job-losses-at-hethel/50236",
+      "date": "2025-08-29",
+      "note": "550 further roles cut, Hethel from ~1,300 to under 1,000"
+    },
+    {
+      "title": "Average Weight of New Cars Rise by almost 400kg",
+      "publisher": "ATF Professional",
+      "url": "https://atfpro.co.uk/2024/08/07/average-weight-of-new-cars-rise-by-almost-400kg/",
+      "date": "2024-08-07",
+      "note": "Autocar road-test means: 1,553 kg 2016, 1,947 kg 2023, 2,087 kg Q1 2024"
+    },
+    {
+      "title": "Small car makers will be exempt from UK’s 2030 Zero Emission Vehicle Mandate",
+      "publisher": "Magneto",
+      "url": "https://www.magnetomagazine.com/articles/small-car-manufacturers-will-be-exempt-from-uks-2030-zero-emission-vehicle-mandate/",
+      "date": "2025-04-09",
+      "note": "Under 1,000 cars exempt; 1,000–2,499 given individual CO2 targets"
+    }
+  ],
+  "related": ["sunday-car-every-day", "where-the-needle-lives", "small-car-revolution-1963"]
+}

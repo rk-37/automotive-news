@@ -1,0 +1,322 @@
+{
+  "slug": "oil-under-the-fingernails",
+  "section": "Workshop",
+  "kicker": "Workshop · The practical pages",
+  "title": "Oil Under the Fingernails",
+  "coverTitle": "Oil Under the Fingernails",
+  "standfirst": "Britain’s independent garages face a competence gap the Institute of the Motor Industry has been counting, and repeatedly revising, since 2021. The cars are getting cleverer faster than the workforce is getting qualified, and the old ones still fill the ramps.",
+  "coverBlurb": "The IMI’s electric-vehicle technician forecast has been revised four times in five years. What the numbers actually say about the workshop floor, plus three checks worth doing.",
+  "briefTitle": "IMI counts 74,734 EV-qualified technicians as the forecast skills gap slips to 2033",
+  "byline": "Mae Foster",
+  "role": "Workshop editor",
+  "dateline": "Birmingham",
+  "date": "2026-07-25",
+  "readingMinutes": 8,
+  "category": "workshop",
+  "heroCaption": "A two-post ramp in a Birmingham independent, where a fifteen-year-old diesel and a battery car queue for the same pair of hands.",
+  "keyFacts": [
+    {
+      "label": "EV-qualified technicians",
+      "value": "74,734"
+    },
+    {
+      "label": "ADAS-qualified technicians",
+      "value": "10,695"
+    },
+    {
+      "label": "UK automotive employment",
+      "value": "766,000"
+    },
+    {
+      "label": "MOT initial tests, 2024–25",
+      "value": "35,229,047"
+    },
+    {
+      "label": "Initial MOT failure rate",
+      "value": "27.90%"
+    }
+  ],
+  "body": [
+    {
+      "type": "dropcapPara",
+      "text": "There are 23,097 private MOT test stations in Great Britain, and between them they put 35,229,047 vehicles through an initial test in the 2024–25 financial year. Both figures are DVSA’s, published in the MOT testing data tables updated on 30 October 2025. Neither has moved much in a decade: the station count peaked at 23,421 in 2016–17 and has drifted downwards since. What has moved, sharply, is what is inside the cars driving onto the ramps."
+    },
+    {
+      "type": "para",
+      "text": "The Institute of the Motor Industry, the sector’s professional body since 1920, put UK automotive employment at 766,000 people across more than 100,000 businesses in its Automotive Labour Market Briefing of March 2026, contributing £35 billion a year. That spans Solihull assembly lines to the parts counter. The part that concerns the independent garage is the workshop floor, and it is there that the arithmetic stops working."
+    },
+    {
+      "type": "statRow",
+      "items": [
+        {
+          "value": "74,734",
+          "label": "UK technicians holding an electric-vehicle qualification",
+          "source": "IMI, 2026"
+        },
+        {
+          "value": "10,695",
+          "label": "UK technicians holding an ADAS qualification",
+          "source": "IMI, 2026"
+        },
+        {
+          "value": "16,000",
+          "label": "open roles across UK motor trades",
+          "source": "IMI, 2026"
+        }
+      ]
+    },
+    {
+      "type": "subhead",
+      "text": "The Count That Keeps Moving"
+    },
+    {
+      "type": "para",
+      "text": "The IMI’s most recent EV TechSafe Technician Forecast, covering the fourth quarter of 2025, was published on 13 May 2026. It records 74,734 technicians holding an electric-vehicle qualification, described as around 35% of the UK technician workforce. In that quarter 2,792 technicians qualified: 6% up on the previous quarter, and 17% down on the same quarter a year earlier. Shortfalls, the forecast says, emerge from 2033 and exceed 43,000 technicians by 2035. The counts are drawn from the vocational qualification datasets of Ofqual and its counterparts in Scotland, Wales and Northern Ireland, which makes them a census rather than a survey."
+    },
+    {
+      "type": "quote",
+      "text": "Unless this qualification trajectory changes dramatically, there will be a dangerous skills shortfall in just five years – just in time for the sale of new petrol and diesel vehicles to be phased out.",
+      "speaker": "Emma Carrigy, Head of Research and Public Affairs, Institute of the Motor Industry",
+      "sourceIndex": 1
+    },
+    {
+      "type": "para",
+      "text": "It is worth being blunt about how far that projection has travelled. On 10 November 2021 the IMI reported 15,400 qualified technicians as at 2020, some 6.5% of the sector, said 90,000 would be needed by 2030 and warned of a 35,700 shortfall by then, with the gap opening as early as 2026. Its March 2023 forecast counted 39,000 qualified, revised the requirement to 103,000 by 2030 and cut the shortfall to 16,000 by 2032. The August 2025 forecast counted 66,788 and put the 2035 shortfall at 25,435. Five months later that had nearly doubled. The gap is real; its date and size have moved four times."
+    },
+    {
+      "type": "table",
+      "title": "Five versions of the same warning",
+      "source": "Institute of the Motor Industry, 2021–2026",
+      "columns": [
+        "Published",
+        "EV-qualified technicians",
+        "Forecast shortfall"
+      ],
+      "rows": [
+        [
+          "10 November 2021",
+          "15,400 (2020 data)",
+          "35,700 by 2030"
+        ],
+        [
+          "March 2023",
+          "39,000",
+          "16,000 by 2032"
+        ],
+        [
+          "19 August 2025",
+          "66,788",
+          "25,435 by 2035"
+        ],
+        [
+          "2 February 2026",
+          "71,942",
+          "More than 44,000 by 2035"
+        ],
+        [
+          "13 May 2026",
+          "74,734",
+          "More than 43,000 by 2035"
+        ]
+      ]
+    },
+    {
+      "type": "note",
+      "text": "One caution on the percentages. The IMI’s February 2026 forecast described 71,942 qualified technicians as around 26% of the technician workforce; its May 2026 forecast described 74,734 as around 35%. An extra 2,792 certificates cannot move a proportion by nine points, so the denominator changed between the two documents and neither says so. Anyone citing these figures should quote the head-count, not the share."
+    },
+    {
+      "type": "subhead",
+      "text": "What TechSafe Certifies"
+    },
+    {
+      "type": "para",
+      "text": "IMI TechSafe is the Institute’s competence standard for work on systems that can injure the person holding the spanner: electric and hybrid drivetrains, advanced driver assistance systems, hydrogen, and connected-vehicle technology. The IMI’s explanation of it, published on 2 June 2026, argues for making it mandatory and lists what the Institute believes follows from not doing so: a higher likelihood of injury on high-voltage or complex systems, greater liability for the business, and weaker consumer confidence. That is a trade body arguing for its own standard, and should be read as such."
+    },
+    {
+      "type": "para",
+      "text": "The physics, though, is nobody’s opinion. The Health and Safety Executive’s motor vehicle repair guidance, last updated on 8 May 2025, states that for electric and hybrid vehicles direct-current voltages between 60 and 1,500 volts are referred to as high voltage, and that in dry conditions accidental contact with parts live above 110 volts dc can be fatal. It requires high-voltage systems to be isolated, secured against inadvertent re-energising and proved dead by testing before work begins, using instruments compliant with GS38. An unqualified technician cutting into an orange cable is not making a commercial error."
+    },
+    {
+      "type": "pullquote",
+      "text": "An unqualified technician cutting into an orange cable is not making a commercial error."
+    },
+    {
+      "type": "subhead",
+      "text": "The Work Is Not Going Away"
+    },
+    {
+      "type": "para",
+      "text": "Anyone expecting the workload to thin out should read the MOT tables. DVSA recorded 35,229,047 initial tests across all classes in 2024–25, up from 34,714,326 the year before, with an initial failure rate of 27.90% falling to 22.44% once minor defects were rectified at the station. For cars and light vans, the leading defect category was lamps, reflectors and electrical equipment, cited in 10.89% of tests, followed by suspension at 8.73%, brakes at 6.63% and tyres at 6.39%. None of that requires a high-voltage certificate. All of it requires somebody competent, present and paid."
+    },
+    {
+      "type": "figure",
+      "chart": "bars",
+      "title": "Why cars and vans fail the MOT",
+      "subtitle": "Classes 3 and 4, 2024–25",
+      "note": "Percentage of initial tests in which the category was cited. A failed test usually carries several failure items, so the categories do not sum to the failure rate.",
+      "source": "DVSA, 2025",
+      "series": [
+        {
+          "label": "Lamps, reflectors, electrical",
+          "value": 10.89,
+          "display": "10.89%",
+          "highlight": true
+        },
+        {
+          "label": "Suspension",
+          "value": 8.73,
+          "display": "8.73%"
+        },
+        {
+          "label": "Brakes",
+          "value": 6.63,
+          "display": "6.63%"
+        },
+        {
+          "label": "Tyres",
+          "value": 6.39,
+          "display": "6.39%"
+        },
+        {
+          "label": "Visibility",
+          "value": 4.54,
+          "display": "4.54%"
+        },
+        {
+          "label": "Body, chassis, structure",
+          "value": 3.41,
+          "display": "3.41%"
+        }
+      ]
+    },
+    {
+      "type": "para",
+      "text": "Government did consider thinning it out. The consultation on moving the first MOT from three years to four ran from 18 January to 22 March 2023 and drew 4,489 responses. On 25 January 2024 the Department for Transport confirmed the first test would stay at three years. The decision left the volume where it was, and the volume is the independent sector’s bread."
+    },
+    {
+      "type": "para",
+      "text": "The competence gap that worries the trade most is the invisible one. The IMI’s ADAS TechSafe forecast for the fourth quarter of 2025, published on 10 June 2026, counts 10,695 qualified technicians, about 3% of the workforce, against a projected requirement of 34,500 by 2032, by which point it expects around 85% of the 32.4 million-vehicle UK car parc to carry Level 2 driver assistance. A windscreen replacement or wheel alignment on such a car is not finished when the glass is bonded or the tracking straight: the forward camera and radar must be recalibrated to the manufacturer’s procedure. Thatcham Research reported on 11 February 2026 that 73% of repair and salvage professionals named the skills gap as a challenge. IMI research published in December 2023 found 39% of motorists believed calibration happened during the MOT. It does not."
+    },
+    {
+      "type": "subhead",
+      "text": "Who Replaces Them"
+    },
+    {
+      "type": "para",
+      "text": "The other half of the problem is demographic, and slower moving. The IMI’s workforce report of October 2025 puts sector employment at about 760,000, some 2.3% of all UK jobs, and records that over 47% of employees are aged over 45. Its Automotive Education Report of 17 March 2026 counted 4,561 automotive apprenticeship starts in the first quarter of 2025/26, down 6% year on year and 20–25% below pre-pandemic levels; autocare technician starts rose 8%, while the vehicle damage pathways of paint, panel and assessment all fell. Nationally the Department for Education put the overall apprenticeship achievement rate at 65.4% for 2024/25, up 4.9 percentage points but still better than a third of starters not finishing."
+    },
+    {
+      "type": "para",
+      "text": "None of that competence is worth much without access to the vehicle. The governing instrument is now domestic: the Competition Act 1998 (Motor Vehicle Agreements Block Exemption) (No. 2) Order 2023, made on 26 May 2023, in force from 1 June 2023, replacing the retained EU block exemption and ceasing to have effect at the end of 31 May 2029. It withholds the exemption from suppliers who deny independent operators access to repair and maintenance information, tools, equipment, software or training on terms worse than their own authorised networks. Aftermarket goods now expressly include software. The Order stops short of tools required to decrypt data, and that exclusion is where the next argument will be had."
+    },
+    {
+      "type": "subhead",
+      "text": "Reading a Cold Start"
+    },
+    {
+      "type": "para",
+      "text": "A rattle in the first two or three seconds after a cold start is one of the more useful noises an older engine makes, because the plausible causes are few and they are not equally serious. The benign explanation is oil drain-down: the pump has to refill galleries that emptied overnight, and the top end runs briefly dry. That is a rule of thumb rather than a diagnosis, and it holds only if the noise fades within a couple of seconds and never returns warm. A harsher, faster rattle that lasts longer and worsens as the oil ages points instead at a timing-chain tensioner losing hydraulic pressure, which on a chain-driven engine is a repair, not a service item. A rhythmic tapping that persists warm suggests hydraulic lifters failing to fill, often because the oil is too old, too thin or simply too low. Check the level cold and on level ground before assuming worse. If the noise has grown month on month, stop guessing and book it in. A chain that jumps takes the valves with it."
+    },
+    {
+      "type": "subhead",
+      "text": "The Five-Minute Belt Check"
+    },
+    {
+      "type": "para",
+      "text": "An auxiliary belt is cheap and its failure is not, because it usually takes the water pump and the alternator out of service at the same moment. Engine off, cold, key out: twist the belt over to see the ribbed face. Fine cracks across the ribs are ordinary ageing on a modern EPDM belt and are tolerated in small numbers. Cracks running along a rib, chunks missing from a rib, or a hard glazed shine where the belt has stopped gripping are all reasons to replace it. Fraying at one edge means misalignment, so the pulley that caused it needs finding too. A rumble or dry whirr that rises with engine speed and stops when the belt is off is a tensioner or idler bearing, not the belt. Intervals vary and the handbook is the authority; inspection at every service with replacement somewhere between four and six years, or roughly 60,000 to 100,000 miles, is typical rather than universal. A cam belt is a different object with a hard interval and a valve-train consequence, and is not a driveway job."
+    },
+    {
+      "type": "subhead",
+      "text": "What the Spark Plug Remembers"
+    },
+    {
+      "type": "para",
+      "text": "A used spark plug is a written record of the last few thousand miles of combustion in one cylinder, which is why the old hands pull all four and lay them out in order. Light grey or biscuit-tan deposits on the insulator nose are what a healthy, correctly fuelled engine leaves behind. Dry black soot indicates a rich mixture, a lazy sensor or too much idling. Oily black wet deposits suggest oil reaching the chamber past rings or valve guides. A white, blistered insulator carrying specks of melted metal means that cylinder has run too hot, and the plug is warning of damage rather than reporting it. Wear matters as much as colour: the centre electrode rounds off and the gap widens with mileage, raising the voltage the coil must supply until it misfires under load. Read them together. One odd plug is a cylinder problem; four matching plugs are a fuelling or ignition problem. Anything melted calls for a compression test and a professional, not a fresh set of plugs."
+    },
+    {
+      "type": "note",
+      "text": "Garage counts in Britain are slippery. There is no public register of independent workshops, so DVSA’s 23,097 private MOT test stations is the nearest hard national figure, and it omits garages that do not test. The Independent Garage Association reported passing 4,500 members during 2025 after a 22% rise, which is a membership number and not a sector census."
+    },
+    {
+      "type": "para",
+      "text": "The skills cliff in front of the independent sector is not mainly about electric cars, and the IMI’s figures say so. Vehicle technicians accounted for around 24% of automotive job postings in the March 2026 briefing, whose conclusion was that the sector is not merely short of skills but structurally under-producing them. The most valuable asset in a Birmingham workshop this week is not the diagnostic tablet on the bench. It is whoever can tell, from three seconds of noise on a cold morning, which of three faults an engine has. On the IMI’s count, nearly half of those people are over 45."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EV TechSafe Technician Forecast - Q4 2025",
+      "publisher": "Institute of the Motor Industry",
+      "url": "https://www.theimi.org.uk/industry-latest/research/ev-techsafe-technician-forecast-q4-2025",
+      "date": "2026-05-13",
+      "note": "74,734 EV-qualified technicians; shortfall above 43,000 by 2035"
+    },
+    {
+      "title": "IMI data shows EV training stall at the same time as sales accelerate",
+      "publisher": "Institute of the Motor Industry",
+      "url": "https://www.theimi.org.uk/industry-latest/news/imi-data-shows-ev-training-stall-same-time-sales-accelerate",
+      "date": "2026-06-11",
+      "note": "Source of the Emma Carrigy quotation"
+    },
+    {
+      "title": "Potential Shortage of 16,000 Qualified Technicians by 2032",
+      "publisher": "Institute of the Motor Industry",
+      "url": "https://www.theimi.org.uk/sites/default/files/2023-04/EV%20Technicians%20forecast%20report%20March%202023v2.pdf",
+      "date": "2023-03",
+      "note": "Earlier forecast: 103,000 needed by 2030, 39,000 qualified"
+    },
+    {
+      "title": "Automotive Labour Market Briefing, March 2026",
+      "publisher": "Institute of the Motor Industry",
+      "url": "https://www.theimi.org.uk/sites/default/files/2026-03/Automotive%20Labour%20Market%20Briefing%20March%202026.pdf",
+      "date": "2026-03",
+      "note": "766,000 employed, £35bn, 16,000 vacancies, technicians 24% of postings"
+    },
+    {
+      "title": "ADAS TechSafe Technician Forecast - Q4 2025",
+      "publisher": "Institute of the Motor Industry",
+      "url": "https://www.theimi.org.uk/industry-latest/research/adas-techsafe-technician-forecast-q4-2025",
+      "date": "2026-06-10",
+      "note": "10,695 ADAS-qualified technicians; 34,500 needed by 2032"
+    },
+    {
+      "title": "Automotive Education Report Edition 16",
+      "publisher": "Institute of the Motor Industry",
+      "url": "https://www.theimi.org.uk/industry-latest/research/automotive-education-report-edition-16",
+      "date": "2026-03-17",
+      "note": "4,561 apprenticeship starts in Q1 2025/26, down 6% year on year"
+    },
+    {
+      "title": "Electric and hybrid vehicles: motor vehicle repair",
+      "publisher": "Health and Safety Executive",
+      "url": "https://www.hse.gov.uk/mvr/topics/electric-hybrid.htm",
+      "date": "2025-05-08",
+      "note": "High-voltage definition and fatal-contact warning"
+    },
+    {
+      "title": "MOT testing data for Great Britain",
+      "publisher": "Driver and Vehicle Standards Agency",
+      "url": "https://www.gov.uk/government/statistical-data-sets/mot-testing-data-for-great-britain",
+      "date": "2025-10-30",
+      "note": "Test volumes, failure rates, defect categories, test station counts"
+    },
+    {
+      "title": "Thatcham Research reports critical skills shortage in UK vehicle repair sector",
+      "publisher": "Thatcham Research",
+      "url": "https://www.thatcham.org/thatcham-research-reports-critical-skills-shortage-in-uk-vehicle-repair-sector/",
+      "date": "2026-02-11",
+      "note": "73% of repair and salvage professionals cite the skills gap"
+    },
+    {
+      "title": "The Competition Act 1998 (Motor Vehicle Agreements Block Exemption) (No. 2) Order 2023",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/uksi/2023/586/made",
+      "date": "2023-05-26",
+      "note": "In force 1 June 2023; expires end of 31 May 2029"
+    }
+  ],
+  "related": [
+    "who-keeps-britain-moving",
+    "glovebox-toolkit",
+    "where-the-needle-lives"
+  ]
+}
